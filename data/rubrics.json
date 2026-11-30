@@ -1,0 +1,456 @@
+[
+  {
+    "id": "m.gs2.001",
+    "paper": "GS2",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Examine",
+    "text": "Fiscal federalism in India has been described as asymmetric, with revenue powers concentrated at the Centre and expenditure responsibilities devolved to the States. Examine this asymmetry and discuss the institutional mechanisms that seek to correct it.",
+    "rubric": [
+      {
+        "id": "c.frame",
+        "label": "Framing the asymmetry",
+        "weight": 4,
+        "descriptor": "Establishes the vertical fiscal imbalance concretely: the Union commands the elastic, buoyant tax bases while States carry the bulk of development expenditure on health, education, agriculture and law and order.",
+        "expectedConcepts": [
+          "vertical fiscal imbalance",
+          "expenditure responsibility",
+          "revenue powers",
+          "Seventh Schedule",
+          "Union List",
+          "State List"
+        ]
+      },
+      {
+        "id": "c.mech",
+        "label": "Institutional correctives",
+        "weight": 5,
+        "descriptor": "Names and explains the correcting mechanisms: the Finance Commission under Article 280 and tax devolution, grants-in-aid under Article 275, the GST Council under Article 279A, and borrowing limits under Article 293.",
+        "expectedConcepts": [
+          "Finance Commission",
+          "Article 280",
+          "tax devolution",
+          "grants-in-aid",
+          "GST Council",
+          "Article 279A",
+          "Article 293"
+        ]
+      },
+      {
+        "id": "c.critique",
+        "label": "Critical evaluation",
+        "weight": 4,
+        "descriptor": "Goes beyond description to evaluate: the rise of cesses and surcharges outside the divisible pool, conditionality in centrally sponsored schemes, horizontal equity disputes between southern and northern States, and the compensation question after GST.",
+        "expectedConcepts": [
+          "cess",
+          "surcharge",
+          "divisible pool",
+          "centrally sponsored schemes",
+          "horizontal devolution",
+          "GST compensation"
+        ]
+      },
+      {
+        "id": "c.structure",
+        "label": "Structure and conclusion",
+        "weight": 2,
+        "descriptor": "Clear introduction stating the position, body organised under headings or distinct paragraphs, and a forward-looking conclusion rather than a summary restatement.",
+        "expectedConcepts": []
+      }
+    ],
+    "modelAnswer": "India's fiscal constitution separates the power to tax from the duty to spend. The Seventh Schedule assigns the Union the buoyant, income-elastic bases — income tax, corporation tax, customs — while the States carry the expenditure that citizens actually encounter: health, school education, agriculture, policing and local infrastructure. The result is a structural vertical fiscal imbalance in which States finance roughly three-fifths of general government expenditure from a materially smaller share of own revenue.\n\nFour institutions work against this gap. The Finance Commission, constituted every fifth year under Article 280, recommends the States' share of the divisible pool and the horizontal formula distributing it. Article 275 provides statutory grants-in-aid for States needing assistance. Since 2017 the GST Council under Article 279A has pooled indirect tax sovereignty into a joint forum where the Union holds one-third of the weighted vote and States two-thirds, requiring a three-fourths majority — a genuine innovation in cooperative federalism. Article 293 regulates State borrowing, bounding the deficit route.\n\nThe correctives are incomplete. Cesses and surcharges sit outside the divisible pool and have grown as a share of gross tax revenue, shrinking what devolution actually divides. Centrally sponsored schemes attach conditions and matching requirements that constrain State priorities. Horizontal devolution remains contested, with higher-income States arguing that need-weighted and population-weighted criteria penalise demographic and fiscal performance. The end of GST compensation in 2022 removed a shock absorber without replacing it.\n\nThe asymmetry is therefore not a defect to be abolished but a design to be managed. The agenda is narrowing the non-divisible share of Union revenue, giving the GST Council a dispute-resolution mechanism, and shifting conditional transfers toward outcome-based rather than input-based conditionality."
+  },
+  {
+    "id": "m.gs4.001",
+    "paper": "GS4",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Analyse",
+    "text": "You are the District Magistrate of a district where a large infrastructure project has been sanctioned. The project will displace about 400 tribal families whose rights under the Forest Rights Act have not yet been settled. The State government is pressing for immediate possession of the land, citing a contractual penalty clause. A local NGO has filed a representation, and sections of the media are reporting the matter. What are the ethical issues involved, and what course of action will you adopt?",
+    "rubric": [
+      {
+        "id": "c.stakeholders",
+        "label": "Stakeholder identification",
+        "weight": 3,
+        "descriptor": "Identifies all affected parties and their legitimate interests: displaced tribal families, State government, project contractor, NGO, media, and the wider public interest in infrastructure.",
+        "expectedConcepts": [
+          "stakeholders|affected parties",
+          "tribal families|displaced families|400 families",
+          "State government",
+          "contractor|penalty clause",
+          "public interest|the public"
+        ]
+      },
+      {
+        "id": "c.dilemma",
+        "label": "Articulating the ethical dilemmas",
+        "weight": 4,
+        "descriptor": "Names the dilemmas in ethical rather than merely administrative terms: legality versus expediency, utilitarian development gain versus rights of a vulnerable minority, obedience to political direction versus constitutional duty, transparency versus administrative convenience.",
+        "expectedConcepts": [
+          "rule of law|legality|lawful|unlawful",
+          "utilitarian|greater number|calculus",
+          "rights of vulnerable groups|historically disadvantaged|vulnerable citizens|weaker sections",
+          "constitutional morality|the Constitution|constitutional duty|oath",
+          "expediency|political direction|political capital",
+          "accountability|answerable|transparency"
+        ]
+      },
+      {
+        "id": "c.action",
+        "label": "Course of action and justification",
+        "weight": 5,
+        "descriptor": "Proposes a specific, lawful, sequenced course of action — settling FRA claims before possession, invoking the relevant provisions, documenting advice to the State in writing, engaging the gram sabha, seeking a timeline extension — and justifies each step.",
+        "expectedConcepts": [
+          "Forest Rights Act|forest rights|FRA",
+          "gram sabha|gram sabhas",
+          "due process|settlement of claims|verification",
+          "written record|in writing|record in writing",
+          "rehabilitation|entitlements|resettlement",
+          "timeline|expedite|renegotiat"
+        ]
+      },
+      {
+        "id": "c.values",
+        "label": "Civil service values demonstrated",
+        "weight": 3,
+        "descriptor": "Explicitly connects the chosen action to administrative values — objectivity, empathy toward weaker sections, courage of conviction, and non-partisanship — without reciting them as a list.",
+        "expectedConcepts": [
+          "empathy|meet the affected|personally",
+          "objectivity|factually|evidence",
+          "courage of conviction|political capital|defensible|indefensible",
+          "integrity|credibility|honest",
+          "compassion towards weaker sections|most vulnerable citizens|vulnerable"
+        ]
+      }
+    ],
+    "modelAnswer": "Stakeholders: the 400 displaced families, whose forest rights are statutory and unsettled; the State government, answerable for fiscal cost and project delivery; the contractor, holding a penalty clause; the NGO and media, performing a legitimate watchdog function; and the public, whose interest lies in both the infrastructure and in the State keeping its own law.\n\nThe ethical issues are four. First, legality versus expediency: possession before settlement of Forest Rights Act claims would be unlawful, and a penalty clause cannot convert an illegality into an option. Second, a utilitarian calculus favouring the many against the rights of a historically disadvantaged few — rights that exist precisely because majoritarian calculus has failed these communities before. Third, the tension between loyalty to political direction and the oath to uphold the Constitution. Fourth, transparency: suppressing the representation would be administratively convenient and ethically indefensible.\n\nMy course of action would be sequenced. I would immediately direct the Sub-Divisional Level Committee to expedite verification of pending individual and community forest rights claims, with a defined timeline, and convene the gram sabhas whose consent the law requires. I would record in writing to the State government that possession cannot lawfully precede settlement, quantify the realistic timeline, and recommend that the penalty exposure be renegotiated with the contractor — offering a solution rather than only an objection. I would meet the affected families and the NGO personally, publish the rehabilitation entitlements, and brief the media factually to prevent the vacuum that rumour fills.\n\nThis course costs time and some political capital. It protects the only thing an administrator cannot rebuild once spent: the State's credibility with its most vulnerable citizens."
+  },
+  {
+    "id": "m.gs3.001",
+    "paper": "GS3",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically examine",
+    "text": "India has committed to achieving net-zero emissions by 2070 while remaining among the fastest-growing large economies. Critically examine the principal tensions in reconciling these two objectives and suggest how they may be managed.",
+    "rubric": [
+      {
+        "id": "c.context",
+        "label": "Framing the commitment accurately",
+        "weight": 3,
+        "descriptor": "States the commitment precisely — net zero by 2070 announced at COP26, alongside the Panchamrit targets — and establishes the baseline of per-capita emissions well below the global average.",
+        "expectedConcepts": [
+          "net zero 2070",
+          "Panchamrit",
+          "COP26",
+          "per capita emissions",
+          "Nationally Determined Contributions"
+        ]
+      },
+      {
+        "id": "c.tensions",
+        "label": "Identifying the tensions",
+        "weight": 5,
+        "descriptor": "Identifies real, specific tensions rather than generic ones: coal dependence and the employment and State-revenue base around it, energy security versus import dependence on critical minerals, the cost of capital for renewables, grid stability and storage, and hard-to-abate industrial sectors.",
+        "expectedConcepts": [
+          "coal dependence",
+          "just transition",
+          "critical minerals",
+          "cost of capital",
+          "grid storage",
+          "hard-to-abate sectors",
+          "energy security"
+        ]
+      },
+      {
+        "id": "c.equity",
+        "label": "Equity and the international dimension",
+        "weight": 3,
+        "descriptor": "Invokes common but differentiated responsibilities, historical cumulative emissions, climate finance shortfalls against the $100 billion pledge, and instruments such as CBAM that shift adjustment costs onto developing exporters.",
+        "expectedConcepts": [
+          "common but differentiated responsibilities",
+          "historical emissions",
+          "climate finance",
+          "CBAM",
+          "technology transfer"
+        ]
+      },
+      {
+        "id": "c.solutions",
+        "label": "Specific, actionable measures",
+        "weight": 4,
+        "descriptor": "Proposes concrete instruments rather than aspirations: carbon markets under the CCTS, green hydrogen, PLI for solar manufacturing and storage, sovereign green bonds, a just-transition fund for coal districts, and demand-side efficiency.",
+        "expectedConcepts": [
+          "carbon credit trading scheme",
+          "green hydrogen",
+          "production linked incentive",
+          "sovereign green bonds",
+          "just transition fund",
+          "energy efficiency"
+        ]
+      }
+    ],
+    "modelAnswer": "India announced at COP26 a net-zero target of 2070 alongside the Panchamrit commitments, including 500 GW of non-fossil capacity and a 45 per cent reduction in the emissions intensity of GDP by 2030. The commitment is made from a position of low historical responsibility: per-capita emissions remain well below the global average, and a substantial development deficit is still to be closed.\n\nThe tensions are concrete. Coal supplies the majority of generation and is embedded in the fiscal base of several States through royalties and cess, and in the livelihoods of coal districts — abatement is therefore a political economy problem, not only an engineering one. Replacing coal imports with import dependence on critical minerals for batteries and electrolysers substitutes one energy-security exposure for another. Renewables are capital-intensive and India's cost of capital is materially higher than in OECD markets, so the same project is dearer here. Variable renewable energy strains a grid short of storage. And steel, cement and fertiliser have no cheap abatement route at present.\n\nThe international dimension compounds this. Common but differentiated responsibilities remain contested in practice; the $100 billion climate finance pledge has been met late and largely through loans; and border instruments such as CBAM transfer adjustment costs onto developing-country exporters who did not create the stock of emissions.\n\nManagement, not resolution, is the realistic objective. A functioning Carbon Credit Trading Scheme can price abatement where it is cheapest. Green hydrogen and PLI-backed domestic manufacturing in solar, cells and electrolysers reduce both emissions and import exposure. Sovereign green bonds and blended finance lower the cost of capital. Critically, a dedicated just-transition fund for coal districts must precede rather than follow closure decisions, because the political sustainability of the 2070 target depends on the first displaced worker being treated well."
+  },
+  {
+    "id": "m.gs1.001",
+    "paper": "GS1",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "text": "Urbanisation in India has been described as \"incomplete\" — demographic concentration without a corresponding transformation of livelihoods or civic institutions. Discuss.",
+    "rubric": [
+      {
+        "id": "c.concept",
+        "label": "Unpacking \"incomplete urbanisation\"",
+        "weight": 3,
+        "descriptor": "Explains the concept: population moves to urban settlements without a matching shift out of informal, low-productivity work and without effective urban local government.",
+        "expectedConcepts": [
+          "informal sector",
+          "census towns",
+          "structural transformation",
+          "livelihood"
+        ]
+      },
+      {
+        "id": "c.evidence",
+        "label": "Evidence and illustration",
+        "weight": 4,
+        "descriptor": "Supports the argument with specifics: growth of census towns without municipal status, circular and seasonal migration, slum populations, the weak implementation of the 74th Amendment, and unfunded urban local bodies.",
+        "expectedConcepts": [
+          "census towns",
+          "74th Amendment",
+          "urban local bodies",
+          "circular migration",
+          "slums",
+          "municipal finance"
+        ]
+      },
+      {
+        "id": "c.balance",
+        "label": "Balance and conclusion",
+        "weight": 3,
+        "descriptor": "Acknowledges counter-evidence — urban India's share of GDP, agglomeration gains in metropolitan regions — and closes with a stated position rather than a shrug.",
+        "expectedConcepts": [
+          "agglomeration",
+          "GDP share",
+          "productivity"
+        ]
+      }
+    ],
+    "modelAnswer": "Urbanisation is called incomplete in India because demographic concentration has outpaced both livelihood transformation and institutional capacity. A large share of urban workers remains in informal, low-productivity employment, so the move from village to city has often been a move between forms of precarity rather than out of it.\n\nThe evidence is visible in settlement patterns. A substantial part of recent urban growth has occurred in census towns — places urban by density and occupation but still governed as panchayats, and therefore without municipal planning powers or finance. Migration is frequently circular and seasonal, which keeps households legally and politically anchored in the village and excludes them from urban entitlements. The 74th Amendment devolved functions on paper, but most urban local bodies lack the functionaries and funds to exercise them; own-source revenue remains thin and property tax under-collected.\n\nThe counter-case is real: metropolitan agglomerations generate a disproportionate share of national output, and productivity gains from density are genuine. But they are concentrated in a handful of regions. The deficit is not of urbanisation but of urban governance — until census towns are municipalised and local bodies are financed, concentration will keep outrunning capacity."
+  },
+  {
+    "id": "m.gs2.002",
+    "paper": "GS2",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically examine",
+    "text": "The collegium system of judicial appointments has been defended as a guarantor of judicial independence and criticised as opaque. Critically examine, and suggest reforms.",
+    "rubric": [
+      {
+        "id": "c.origin",
+        "label": "Origin and constitutional basis",
+        "weight": 4,
+        "descriptor": "Traces the system through the Three Judges Cases, explains that it is a judicial construction rather than a constitutional text, and notes the striking down of the NJAC in 2015.",
+        "expectedConcepts": [
+          "Three Judges Cases",
+          "Article 124",
+          "Article 217",
+          "NJAC",
+          "Ninety-ninth Amendment",
+          "basic structure"
+        ]
+      },
+      {
+        "id": "c.defence",
+        "label": "The case for the system",
+        "weight": 3,
+        "descriptor": "States the strongest version of the defence: insulation from executive patronage, protection against appointments rewarding pliancy, and the historical experience of supersession.",
+        "expectedConcepts": [
+          "judicial independence",
+          "executive interference",
+          "supersession",
+          "separation of powers"
+        ]
+      },
+      {
+        "id": "c.critique",
+        "label": "The case against",
+        "weight": 4,
+        "descriptor": "States the criticisms precisely: absence of published criteria, no secretariat or record, delays and the Memorandum of Procedure stalemate, and persistent under-representation of women, SC/ST and OBC judges.",
+        "expectedConcepts": [
+          "opacity",
+          "Memorandum of Procedure",
+          "diversity",
+          "accountability",
+          "nepotism",
+          "delay"
+        ]
+      },
+      {
+        "id": "c.reform",
+        "label": "Concrete reform proposals",
+        "weight": 4,
+        "descriptor": "Proposes implementable reforms rather than restating the NJAC: a permanent secretariat, published eligibility criteria and reasons, fixed timelines binding on both collegium and government, and diversity reporting.",
+        "expectedConcepts": [
+          "permanent secretariat",
+          "published criteria",
+          "timelines",
+          "transparency",
+          "diversity targets"
+        ]
+      }
+    ],
+    "modelAnswer": "The collegium is not in the Constitution. Articles 124 and 217 require the President to appoint judges \"after consultation with\" the Chief Justice; the Second and Third Judges Cases (1993, 1998) read \"consultation\" as \"concurrence\" and vested primacy in a collegium of senior judges. When Parliament attempted to replace it through the Ninety-ninth Amendment and the NJAC Act, the Supreme Court struck both down in 2015 as violating the basic structure.\n\nThe defence is serious. Judicial appointments controlled by the executive invite appointments that reward pliancy, and India has the experience of the 1973 supersessions to draw on. An independent judiciary is the only forum in which the State can be held to its own law, and the mechanism that selects its members cannot be in the gift of the litigant that appears before it most often.\n\nThe criticism is equally serious, and it is procedural rather than ideological. The collegium publishes no criteria against which candidates are assessed and, until recently, no reasons. It has no secretariat, no permanent record and no research capacity. The Memorandum of Procedure has been unsettled since 2015, producing long stalemates in which the government simply sits on recommendations — an effective veto exercised through delay. Representation of women and of Scheduled Caste, Scheduled Tribe and Other Backward Class communities on the higher judiciary remains low.\n\nReform does not require reviving the NJAC. A permanent, professionally staffed secretariat to compile verified records; published eligibility criteria and written reasons for selection and supersession; timelines binding on the collegium and on the government, with reiteration deemed final after a fixed period; and an annual diversity report would address opacity without transferring primacy. Independence is protected by the source of the decision; legitimacy is earned by the reasons given for it."
+  },
+  {
+    "id": "m.gs3.002",
+    "paper": "GS3",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Analyse",
+    "text": "Despite sustained growth, India's manufacturing sector has not absorbed labour at the rate expected of a developing economy at this stage. Analyse the reasons and evaluate recent policy responses.",
+    "rubric": [
+      {
+        "id": "c.diagnosis",
+        "label": "Diagnosing the problem",
+        "weight": 5,
+        "descriptor": "Identifies structural causes with specificity: the missing middle in firm size, rigidity in labour regulation for larger firms, capital-intensity bias from factor-price distortions, infrastructure and logistics costs, and skill mismatch.",
+        "expectedConcepts": [
+          "missing middle",
+          "firm size distribution|size distribution",
+          "labour regulation|regulatory threshold|retrenchment|100 workers",
+          "capital intensity|capital-intensive|favoured capital",
+          "logistics cost|logistics costs",
+          "skill mismatch|skilling|matched to employer",
+          "informality|informal"
+        ]
+      },
+      {
+        "id": "c.evidence",
+        "label": "Use of evidence",
+        "weight": 3,
+        "descriptor": "Grounds the argument in observable patterns — the share of manufacturing in GVA and employment, the dominance of services-led growth, and the contrast with East Asian trajectories.",
+        "expectedConcepts": [
+          "gross value added",
+          "employment share|share of employment|share of both gross value added and employment",
+          "services-led growth|led by services|services-led",
+          "East Asia|East Asian"
+        ]
+      },
+      {
+        "id": "c.policy",
+        "label": "Evaluation of policy responses",
+        "weight": 5,
+        "descriptor": "Evaluates rather than lists: PLI schemes and their sector concentration, the four Labour Codes and their pending implementation, GST's effect on formalisation, the National Logistics Policy and PM Gati Shakti — noting what each does and does not address.",
+        "expectedConcepts": [
+          "production linked incentive|Production Linked Incentive|PLI",
+          "Labour Codes|Labour Code",
+          "GST",
+          "National Logistics Policy",
+          "Gati Shakti",
+          "formalisation|formalization|formalising"
+        ]
+      },
+      {
+        "id": "c.structure",
+        "label": "Structure and judgement",
+        "weight": 2,
+        "descriptor": "Reaches a stated judgement on whether the policy mix matches the diagnosis, rather than ending with a neutral summary.",
+        "expectedConcepts": []
+      }
+    ],
+    "modelAnswer": "India's growth has been led by services, and manufacturing's share of both gross value added and employment has been broadly flat for two decades — a pattern that diverges sharply from the East Asian path, where manufacturing absorbed labour moving out of agriculture before services expanded.\n\nThe causes are structural. India's firm size distribution has a missing middle: very many micro-enterprises, few mid-sized firms, and a small number of large ones. Mid-sized firms are where labour-absorbing manufacturing usually happens, and regulatory thresholds have historically penalised crossing them — most visibly the provisions applying to establishments above 100 workers. Relative factor prices have favoured capital, through subsidised credit and accelerated depreciation, in an economy with surplus labour. Logistics costs remain high as a share of value. And the skilling system produces certificates poorly matched to employer demand.\n\nThe policy response has been substantial but partial. Production Linked Incentive schemes have drawn investment, though they concentrate in capital-intensive sectors such as electronics assembly and pharmaceuticals, where employment elasticity is modest. The four Labour Codes consolidate 29 statutes and raise the threshold for retrenchment approval, but implementation awaits State rules and the gap between enactment and effect is where the reform currently sits. GST has aided formalisation by making input-tax credit contingent on compliance along the chain. The National Logistics Policy and PM Gati Shakti address a genuine cost disadvantage but operate on a long horizon.\n\nThe diagnosis and the policy mix are therefore only partly aligned. The instruments address cost of doing business and headline investment; they do less for the labour-intensive, mid-sized firm in textiles, leather and food processing where absorption would actually occur. A policy mix matched to the diagnosis would weight incentives toward employment created rather than output produced."
+  },
+  {
+    "id": "m.gs4.002",
+    "paper": "GS4",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "text": "\"Transparency is a means; accountability is the end.\" In the light of this statement, examine whether India's transparency legislation has delivered accountability in public administration.",
+    "rubric": [
+      {
+        "id": "c.concept",
+        "label": "Distinguishing the two concepts",
+        "weight": 3,
+        "descriptor": "Draws a clear conceptual distinction: transparency is availability of information; accountability is answerability plus consequence. Information without consequence is disclosure theatre.",
+        "expectedConcepts": [
+          "transparency|disclosure",
+          "accountability|accountable",
+          "answerability|answerable",
+          "enforceability|enforcement|enforce",
+          "consequence|consequences"
+        ]
+      },
+      {
+        "id": "c.apply",
+        "label": "Application to Indian instruments",
+        "weight": 4,
+        "descriptor": "Applies the distinction to real instruments: RTI 2005, the Lokpal and Lokayuktas Act, whistleblower protection, social audits under MGNREGA, and citizens' charters.",
+        "expectedConcepts": [
+          "Right to Information|RTI",
+          "Lokpal",
+          "whistleblower|Whistleblowers",
+          "social audit|social audits",
+          "Information Commission|citizens charter",
+          "recovery|disciplinary|pendenc"
+        ]
+      },
+      {
+        "id": "c.judgement",
+        "label": "Reasoned judgement",
+        "weight": 3,
+        "descriptor": "Reaches a defensible verdict with reasons — partial delivery, with the binding constraint identified — rather than a balanced-sounding non-answer.",
+        "expectedConcepts": []
+      }
+    ],
+    "modelAnswer": "Transparency makes information available; accountability makes someone answerable for what the information reveals, and attaches a consequence. The two are related but not identical, and a system can produce a great deal of the first while delivering very little of the second.\n\nIndia's record illustrates the gap. The Right to Information Act, 2005 has been genuinely transformative in creating a legal claim on official information, and it has exposed misallocation in welfare delivery, land records and public works. But disclosure converts into accountability only where an enforcement route exists. Information Commissions carry large pendencies and vacancies; the Whistleblowers Protection Act, 2014 remains substantially unoperationalised, so the person who supplies the information bears the risk without the protection; and the Lokpal was constituted only after long delay. Social audits under MGNREGA are the clearest counter-example — they work precisely because findings feed a defined recovery and disciplinary process.\n\nThe verdict is partial delivery. Transparency legislation has done its own job well. The binding constraint is downstream: the institutions that must act on disclosure are under-resourced and, in the case of whistleblower protection, largely absent. Accountability will not improve by legislating more disclosure; it will improve by funding and empowering the bodies that must respond to it."
+  },
+  {
+    "id": "m.gs1.002",
+    "paper": "GS1",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "text": "Assess the significance of the Civil Disobedience Movement (1930-34) in widening the social base of the Indian national movement.",
+    "rubric": [
+      {
+        "id": "c.narrative",
+        "label": "Accurate historical narrative",
+        "weight": 3,
+        "descriptor": "Accurate on the arc: the Dandi March and salt satyagraha, the first phase, the Gandhi-Irwin Pact and Round Table Conference, and the second phase and its decline.",
+        "expectedConcepts": [
+          "Dandi March",
+          "salt satyagraha",
+          "Gandhi-Irwin Pact",
+          "Round Table Conference",
+          "Poona Pact"
+        ]
+      },
+      {
+        "id": "c.social",
+        "label": "Analysis of social base",
+        "weight": 4,
+        "descriptor": "Analyses which groups entered the movement and how: women in unprecedented numbers, peasantry through no-tax campaigns, tribal and forest communities over forest laws, merchants through boycott, and the limits regarding Muslim and Dalit participation.",
+        "expectedConcepts": [
+          "women participation",
+          "peasantry",
+          "no-tax campaign",
+          "forest satyagraha",
+          "business class",
+          "Muslim participation",
+          "Depressed Classes"
+        ]
+      },
+      {
+        "id": "c.assessment",
+        "label": "Assessment against the question",
+        "weight": 3,
+        "descriptor": "Answers the question actually asked — significance for widening the base — rather than narrating the movement, and notes where widening did not occur.",
+        "expectedConcepts": []
+      }
+    ],
+    "modelAnswer": "The Civil Disobedience Movement began with the Dandi March in March 1930 and the deliberate breach of the salt law — an issue chosen because it touched every household regardless of class. It was suspended after the Gandhi-Irwin Pact of 1931, resumed after the failure of the Second Round Table Conference, and petered out by 1934.\n\nIts significance for the movement's social base was substantial. Women participated on a scale not seen before, picketing liquor and foreign-cloth shops and courting arrest in large numbers, which permanently altered the assumption that nationalist politics was a male arena. The peasantry entered through no-revenue and no-tax campaigns, most sharply in Gujarat and the United Provinces. Tribal and forest communities joined over forest laws in the Central Provinces and Maharashtra, grafting local grievance onto national demand. Merchants and industrialists supported boycott, which aligned commercial interest with swadeshi.\n\nThe widening was uneven. Muslim participation was markedly lower than in the Non-Cooperation years, as the Khilafat bridge had gone and separate-electorate politics had hardened. The movement also ran into the question of Depressed Class representation, settled under duress through the Poona Pact of 1932.\n\nThe movement therefore converted the Congress from a largely urban, middle-class body into something approaching a mass organisation with rural depth — while leaving unresolved the two cleavages, communal and caste, that would define the next two decades."
+  }
+]

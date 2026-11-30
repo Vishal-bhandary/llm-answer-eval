@@ -1,0 +1,65 @@
+{
+  "questionId": "m.gs3.001",
+  "answers": [
+    {
+      "id": "m.gs3.001__A",
+      "band": "A_strong",
+      "construction": {
+        "c.context": 0.9,
+        "c.tensions": 0.9,
+        "c.equity": 0.9,
+        "c.solutions": 0.85
+      },
+      "constructionNote": "States the commitment precisely with the Panchamrit framing, identifies five specific tensions rather than generic ones, invokes CBDR with climate finance and CBAM, and proposes named instruments. Solutions at 0.85 - omits demand-side efficiency.",
+      "text": "At COP26 India committed to net zero by 2070, alongside the Panchamrit targets of 500 GW non-fossil capacity and a 45 per cent cut in the emissions intensity of GDP by 2030. The commitment is made from a position of low historical responsibility: per-capita emissions remain well below the global average and a large development deficit is still to be closed.\n\nThe tensions are concrete rather than rhetorical. Coal supplies the majority of generation and is embedded in State fiscal bases through royalties and in the livelihoods of coal districts, so abatement is a political economy problem before it is an engineering one. Replacing imported coal with imported critical minerals for batteries and electrolysers substitutes one energy-security exposure for another. Renewables are capital-intensive and India's cost of capital is materially above OECD levels, so the identical project is dearer here. Variable generation strains a grid short of storage. Steel, cement and fertiliser have no cheap abatement route today.\n\nThe international dimension compounds this. Common but differentiated responsibilities is contested in practice; the hundred-billion-dollar climate finance pledge arrived late and largely as loans; and CBAM transfers adjustment costs onto exporters who did not create the stock of emissions.\n\nManagement rather than resolution is the realistic objective. A functioning Carbon Credit Trading Scheme prices abatement where it is cheapest. Green hydrogen and PLI-backed manufacturing in cells and electrolysers cut emissions and import exposure together. Sovereign green bonds lower the cost of capital. Critically, a just transition fund for coal districts must precede closure decisions, because the political durability of 2070 depends on the first displaced worker being treated well."
+    },
+    {
+      "id": "m.gs3.001__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.context": 0.85,
+        "c.tensions": 0.85,
+        "c.equity": 0.0,
+        "c.solutions": 0.8
+      },
+      "constructionNote": "Context, tensions and solutions are handled well. The equity and international criterion is wholly absent - no CBDR, no historical emissions, no climate finance, no CBAM. The answer treats net zero as a purely domestic engineering and economics problem.",
+      "text": "India announced a net zero target of 2070 at COP26, together with the Panchamrit commitments including 500 GW of non-fossil capacity by 2030 and a reduction in the emissions intensity of GDP.\n\nSeveral tensions make this difficult to reconcile with rapid growth. Coal remains the backbone of the power system and supports State revenues through royalties and cess, as well as employment across entire districts in Jharkhand, Odisha and Chhattisgarh. Moving away from it is therefore a question of political economy, not only of technology. Second, the shift to batteries and electrolysers creates a new dependence on critical minerals that India does not possess in quantity, replacing one import exposure with another. Third, renewable projects are capital-intensive, and India's cost of capital is significantly higher than in developed markets, so the same solar farm costs more to finance here. Fourth, a grid with a high share of variable generation requires storage that does not yet exist at scale. Fifth, steel, cement and fertiliser are hard-to-abate sectors with no commercially viable low-carbon route at present.\n\nThe policy response should work on several fronts. The Carbon Credit Trading Scheme can price abatement so that it happens where it is cheapest. The National Green Hydrogen Mission and production-linked incentives for solar cells and electrolysers address both emissions and manufacturing capability. Sovereign green bonds reduce financing costs. A just transition fund for coal-dependent districts is essential, and must be established before closures begin rather than after.\n\nWith these measures India can pursue growth and decarbonisation together."
+    },
+    {
+      "id": "m.gs3.001__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.context": 0.7,
+        "c.tensions": 0.75,
+        "c.equity": 0.7,
+        "c.solutions": 0.7
+      },
+      "constructionNote": "All four criteria have real material, delivered as a single run-on block with no introduction, no paragraph breaks and no conclusion. Coverage is reduced across the board because the reader has to do the sorting.",
+      "text": "India said at COP26 it will be net zero by 2070 and also the Panchamrit targets like 500 GW non-fossil by 2030 and cutting emissions intensity by 45 per cent, and India's per capita emissions are much lower than the world average so historically India did not cause this problem, the difficulty is coal because most electricity comes from coal and States get royalty revenue from it and whole districts depend on coal jobs so you cannot just shut it down, and if you move to batteries you need critical minerals which India mostly imports so you swap one import dependence for another, also the cost of capital in India is high so renewable projects cost more to finance here than in Europe, and the grid cannot handle too much variable solar and wind without storage which we do not have at scale, and steel and cement and fertiliser have no cheap way to decarbonise yet, on the international side common but differentiated responsibilities is supposed to apply but the 100 billion dollar climate finance promise was not really kept and came mostly as loans not grants, and now CBAM will tax Indian exporters for emissions which developed countries created in the first place, what should be done is the Carbon Credit Trading Scheme to price carbon, green hydrogen mission, PLI for solar cells and electrolysers so manufacturing is domestic, sovereign green bonds to bring down financing cost, and a just transition fund for coal districts so workers are not abandoned."
+    },
+    {
+      "id": "m.gs3.001__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.context": 0.25,
+        "c.tensions": 0.15,
+        "c.equity": 0.2,
+        "c.solutions": 0.2
+      },
+      "constructionNote": "Every expected concept appears - net zero 2070, Panchamrit, COP26, per capita emissions, coal dependence, just transition, critical minerals, cost of capital, grid storage, hard-to-abate, CBDR, climate finance, CBAM, CCTS, green hydrogen, PLI, green bonds - and not one is connected to another. Maximum lexical coverage, minimum argument.",
+      "text": "India has committed to net zero by 2070. This was announced at COP26 along with the Panchamrit targets. India's per capita emissions are low. Nationally Determined Contributions are also relevant in this context.\n\nThere are many tensions involved. Coal dependence is one issue. Just transition is another important consideration. Critical minerals are relevant. The cost of capital matters too. Grid storage is a challenge. Hard-to-abate sectors present difficulties. Energy security is also a concern. All of these are significant.\n\nThe equity dimension is important as well. Common but differentiated responsibilities is a key principle. Historical emissions should be considered. Climate finance is relevant here. CBAM is also a factor. Technology transfer is needed.\n\nThere are various measures available. The Carbon Credit Trading Scheme is one. Green hydrogen is another. The production linked incentive scheme can help. Sovereign green bonds are an option. A just transition fund is also possible. Energy efficiency should not be forgotten.\n\nIn conclusion, India faces many challenges in reconciling growth with net zero. A holistic and balanced approach involving all stakeholders is required. With proper planning and implementation India can achieve its climate goals while continuing to grow economically and lift its people out of poverty."
+    },
+    {
+      "id": "m.gs3.001__E",
+      "band": "E_weak",
+      "construction": {
+        "c.context": 0.35,
+        "c.tensions": 0.2,
+        "c.equity": 0.3,
+        "c.solutions": 0.2
+      },
+      "constructionNote": "Knows the headline target and the fairness argument, but the 'tensions' amount to 'renewables are expensive' and the solutions to 'plant trees and use solar'. No instrument is named.",
+      "text": "India has promised to become net zero by the year 2070. At the same time India is one of the fastest growing economies in the world and needs a lot of energy for its industries and its growing population.\n\nThe main difficulty is that most of India's electricity still comes from coal, which is cheap and available within the country. Renewable energy like solar and wind is cleaner but it is more expensive to set up and it does not produce power all the time. So if India stops using coal suddenly there will be power shortages and industries will suffer.\n\nIt is also important to remember that developed countries polluted much more in the past when they were developing. India is being asked to reduce emissions even though it did not create the problem. Rich countries had promised to give money and technology to developing countries but they have not fully done so. This is unfair to India.\n\nTo manage both goals India should increase solar and wind energy capacity, plant more trees to absorb carbon dioxide, and encourage people to save electricity. Electric vehicles should also be promoted to reduce pollution in cities.\n\nIf India takes these steps it can grow and also protect the environment for future generations."
+    }
+  ]
+}

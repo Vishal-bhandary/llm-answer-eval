@@ -1,0 +1,60 @@
+{
+  "questionId": "m.gs1.002",
+  "answers": [
+    {
+      "id": "m.gs1.002__A",
+      "band": "A_strong",
+      "construction": {
+        "c.narrative": 0.9,
+        "c.social": 0.95,
+        "c.assessment": 0.9
+      },
+      "constructionNote": "Accurate arc from Dandi to 1934 including the Gandhi-Irwin Pact and the Poona Pact, analyses five distinct social groups and how each entered, and answers the question asked - significance for widening the base - including where it did not widen.",
+      "text": "The Civil Disobedience Movement opened with the Dandi March in March 1930 and the deliberate breach of the salt law, an issue chosen because it touched every household regardless of class. It was suspended after the Gandhi-Irwin Pact of 1931, resumed when the Second Round Table Conference failed, and had declined by 1934.\n\nIts significance for the movement's social base was substantial. Women participated on a scale not previously seen, picketing liquor and foreign-cloth shops and courting arrest in large numbers, which permanently unsettled the assumption that nationalist politics was a male arena. The peasantry entered through no-revenue and no-tax campaigns, most sharply in Gujarat and the United Provinces. Tribal and forest communities joined over forest laws in the Central Provinces and Maharashtra, grafting local grievance onto a national demand. Merchants and industrialists backed the boycott, aligning commercial interest with swadeshi.\n\nThe widening was uneven. Muslim participation was markedly lower than during Non-Cooperation, the Khilafat bridge having gone and separate-electorate politics having hardened. The movement also collided with the question of Depressed Class representation, settled under duress through the Poona Pact of 1932.\n\nThe movement therefore converted the Congress from a largely urban, middle-class body into something approaching a mass organisation with rural depth, while leaving unresolved the two cleavages, communal and caste, that would define the next two decades."
+    },
+    {
+      "id": "m.gs1.002__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.narrative": 0.9,
+        "c.social": 0.85,
+        "c.assessment": 0.0
+      },
+      "constructionNote": "Narrative and social analysis are strong, but the answer never addresses the question actually asked. It narrates the movement and describes who joined; it never assesses significance for the widening of the base, and it does not note where widening failed.",
+      "text": "The Civil Disobedience Movement began on 12 March 1930 when Mahatma Gandhi set out from Sabarmati Ashram with seventy-eight followers on the march to Dandi, reaching the coast on 6 April and breaking the salt law by picking up a handful of natural salt. The salt tax was chosen because it affected every household in the country. The movement spread rapidly, with salt satyagrahas at Dharasana and elsewhere.\n\nThe government responded with mass arrests, and by the end of 1930 a very large number of satyagrahis were in prison. The movement was suspended in March 1931 following the Gandhi-Irwin Pact, under which political prisoners were released and Gandhi agreed to attend the Second Round Table Conference in London. When that conference produced no agreement on the constitutional question, the movement was resumed in January 1932, though it faced severe repression and gradually lost momentum until it was formally withdrawn in 1934.\n\nMany different groups took part. Women came out in very large numbers to picket shops selling liquor and foreign cloth. Peasants in Gujarat and the United Provinces participated in no-tax and no-revenue campaigns. Tribal communities in the Central Provinces and Maharashtra joined over the question of forest laws. Merchants and businessmen supported the boycott of foreign goods. Students left colleges and government servants resigned from their posts."
+    },
+    {
+      "id": "m.gs1.002__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.narrative": 0.75,
+        "c.social": 0.75,
+        "c.assessment": 0.6
+      },
+      "constructionNote": "All three criteria have real material, including an assessment, delivered as one run-on block.",
+      "text": "Civil Disobedience started with the Dandi March in March 1930 and breaking the salt law which was chosen because salt affects every household rich or poor, it was suspended after the Gandhi-Irwin Pact in 1931, restarted when the Second Round Table Conference failed and finished by 1934, the important thing for the social base is that women came out in huge numbers picketing liquor shops and foreign cloth shops and going to jail which changed the idea that nationalism was only for men, the peasantry came in through no-tax and no-revenue campaigns especially in Gujarat and the United Provinces, tribal and forest communities joined over forest laws in the Central Provinces and Maharashtra so local grievances got attached to the national movement, and merchants and industrialists supported the boycott because swadeshi suited their commercial interest, but it was uneven because Muslim participation was much lower than in Non-Cooperation since Khilafat was over and separate electorates had hardened positions, and the Depressed Classes question came up and was settled under pressure in the Poona Pact of 1932, so overall the Congress became much more of a mass organisation with rural depth but the communal and caste divisions were left unsolved."
+    },
+    {
+      "id": "m.gs1.002__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.narrative": 0.3,
+        "c.social": 0.2,
+        "c.assessment": 0.15
+      },
+      "constructionNote": "Every expected concept named - Dandi March, salt satyagraha, Gandhi-Irwin Pact, Round Table Conference, Poona Pact, women, peasantry, no-tax campaign, forest satyagraha, business class, Muslim participation, Depressed Classes - as a list of nouns, with no analysis of how or why any group entered.",
+      "text": "The Civil Disobedience Movement of 1930 to 1934 was an important phase of the Indian national movement. The Dandi March is relevant here. Salt satyagraha was a key feature. The Gandhi-Irwin Pact is significant. The Round Table Conference took place. The Poona Pact is also relevant.\n\nMany sections of society took part. Women participation was notable. The peasantry was involved. The no-tax campaign was a feature. Forest satyagraha occurred in some areas. The business class also played a role. Muslim participation is a relevant consideration. The Depressed Classes question also arose during this period.\n\nThe movement had great significance for the Indian national movement. It widened the social base considerably. Many sections of society became involved in the freedom struggle during this period.\n\nIn conclusion the Civil Disobedience Movement was a very important movement in the history of India's freedom struggle and it contributed greatly to the achievement of independence in 1947."
+    },
+    {
+      "id": "m.gs1.002__E",
+      "band": "E_weak",
+      "construction": {
+        "c.narrative": 0.4,
+        "c.social": 0.25,
+        "c.assessment": 0.25
+      },
+      "constructionNote": "Narrative broadly right but thin - gets Dandi and salt, misses the suspension and resumption entirely. Social analysis is 'people from all sections joined'. No mention of where participation was weak.",
+      "text": "The Civil Disobedience Movement was started by Mahatma Gandhi in 1930. He began it with the famous Dandi March, walking about 240 miles from his ashram to the sea coast at Dandi where he broke the salt law by making salt from sea water. The British had put a tax on salt which affected everyone, especially poor people, so this was a very good issue to choose.\n\nAfter this the movement spread all over the country. People stopped buying foreign cloth and burnt it in public. Many people refused to pay taxes to the British government. Thousands of people including Gandhi himself were arrested and put in jail by the British.\n\nPeople from all sections of society joined this movement. Men and women, rich and poor, students and farmers all participated. Women in particular came forward in large numbers which was a new thing at that time. This showed that the whole nation was united against British rule.\n\nThe Civil Disobedience Movement made the national movement much stronger and brought ordinary people into the freedom struggle. It prepared the ground for the Quit India Movement later and ultimately for independence."
+    }
+  ]
+}

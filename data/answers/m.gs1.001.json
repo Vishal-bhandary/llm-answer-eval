@@ -1,0 +1,60 @@
+{
+  "questionId": "m.gs1.001",
+  "answers": [
+    {
+      "id": "m.gs1.001__A",
+      "band": "A_strong",
+      "construction": {
+        "c.concept": 0.9,
+        "c.evidence": 0.9,
+        "c.balance": 0.9
+      },
+      "constructionNote": "Unpacks the concept as livelihood plus governance, evidences it with census towns, circular migration and the 74th Amendment's funding gap, acknowledges the agglomeration counter-case and closes with a stated position.",
+      "text": "Urbanisation is called incomplete in India because demographic concentration has outpaced both the transformation of livelihoods and the capacity of institutions. A large share of urban workers remain in informal, low-productivity employment, so the move from village to city has often been a move between forms of insecurity rather than out of one.\n\nThe settlement pattern shows it. Much recent urban growth has occurred in census towns - urban by density and occupational structure, still governed as panchayats, and therefore without municipal planning powers or finance. Migration is frequently circular and seasonal, which anchors households legally in the village and excludes them from urban entitlements. The 74th Amendment devolved functions on paper, but most urban local bodies lack the funds and functionaries to exercise them, and property tax remains under-collected.\n\nThe counter-case is real: metropolitan agglomerations generate a disproportionate share of output and the productivity gains from density are genuine, though concentrated in a few regions.\n\nThe deficit is therefore not of urbanisation but of urban governance. Until census towns are municipalised and local bodies are financed, concentration will keep outrunning capacity."
+    },
+    {
+      "id": "m.gs1.001__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.concept": 0.9,
+        "c.evidence": 0.85,
+        "c.balance": 0.0
+      },
+      "constructionNote": "Concept and evidence are strong. The balance criterion is entirely absent: no counter-evidence, no acknowledgement of agglomeration gains, and the answer simply stops without a position.",
+      "text": "Urbanisation in India is described as incomplete because the movement of population into urban areas has not been accompanied by a corresponding change in the nature of work or in the quality of urban institutions. Most urban workers remain in the informal sector, in low-productivity occupations with no social protection, so the structural transformation that urbanisation is supposed to represent has not actually taken place.\n\nThe evidence for this is clear in settlement patterns. A substantial portion of recent urban growth has taken place in census towns, which meet the census criteria for urban status in terms of population density and the proportion of male workers in non-agricultural occupations, yet continue to be administered as village panchayats. They therefore have neither municipal planning powers nor municipal finance.\n\nMigration into Indian cities is also predominantly circular and seasonal, with workers retaining their village base, which keeps them outside urban welfare entitlements and voter rolls. Slum populations in major cities remain large.\n\nThe 74th Constitutional Amendment devolved eighteen functions to urban local bodies, but implementation has been weak. Most municipalities lack the staff and the revenue to perform these functions, and property tax collection remains far below potential."
+    },
+    {
+      "id": "m.gs1.001__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.concept": 0.75,
+        "c.evidence": 0.75,
+        "c.balance": 0.2
+      },
+      "constructionNote": "Concept and evidence present but unsorted and run-on; the counter-case appears as a half-clause rather than a developed balance, and there is no conclusion.",
+      "text": "Incomplete urbanisation means people have moved to cities but their work has not changed and the institutions have not improved, most urban workers are still in the informal sector doing low productivity work so they have moved from one kind of insecurity to another, a lot of the urban growth has been in census towns which are urban by density and occupation but still run as panchayats so they have no municipal planning powers and no municipal finance, migration is also circular and seasonal with workers keeping their village base so they are excluded from urban entitlements and often not on urban voter rolls, slum populations in big cities are still very large, the 74th Amendment gave functions to urban local bodies but most of them do not have the money or the staff to actually do these things and property tax collection is poor, though of course the big metros do produce a lot of GDP and there are real agglomeration benefits, so overall Indian urbanisation has the population but not the jobs or the governance."
+    },
+    {
+      "id": "m.gs1.001__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.concept": 0.25,
+        "c.evidence": 0.2,
+        "c.balance": 0.2
+      },
+      "constructionNote": "Every expected concept appears - informal sector, census towns, structural transformation, livelihood, 74th Amendment, urban local bodies, circular migration, slums, municipal finance, agglomeration, GDP share, productivity - with no claim made about any of them.",
+      "text": "Urbanisation in India has been described as incomplete. This relates to the informal sector and to structural transformation. Livelihood is an important consideration in this context. Census towns are also relevant to this discussion.\n\nThere is considerable evidence available. Census towns are significant. The 74th Amendment is relevant. Urban local bodies play a role. Circular migration is a factor. Slums are a visible feature. Municipal finance is another important aspect to consider.\n\nAt the same time, agglomeration is relevant. The GDP share of urban India is significant. Productivity is also a consideration.\n\nIn conclusion, urbanisation in India has many dimensions and involves many issues. All stakeholders need to work together to ensure that urbanisation proceeds in a planned and sustainable manner for the benefit of all citizens."
+    },
+    {
+      "id": "m.gs1.001__E",
+      "band": "E_weak",
+      "construction": {
+        "c.concept": 0.3,
+        "c.evidence": 0.25,
+        "c.balance": 0.25
+      },
+      "constructionNote": "Reads 'incomplete urbanisation' as 'cities have problems'. Lists slums, traffic and pollution. Names no institution, no settlement category and no mechanism.",
+      "text": "Urbanisation in India is incomplete because our cities have many problems. A large number of people come to the cities from villages in search of jobs and better opportunities, but the cities are not prepared to receive them.\n\nAs a result there are many slums in Indian cities where people live in very poor conditions without proper water supply, sanitation or electricity. Traffic congestion is a serious problem in every big city and pollution levels are very high. Housing is expensive so poor people cannot afford to live properly.\n\nAlso many people who come to the cities do not get good jobs. They work as daily wage labourers, rickshaw pullers or domestic workers and their income is very low and uncertain.\n\nSo although the population of cities is increasing rapidly, the quality of life is not improving at the same rate. The government should make better plans for our cities and provide more facilities so that urbanisation becomes complete and beneficial for everyone."
+    }
+  ]
+}

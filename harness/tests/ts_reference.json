@@ -1,0 +1,227 @@
+{
+  "m.gs1.001__A": {
+    "c.concept": 2,
+    "c.evidence": 3.5,
+    "c.balance": 2.5
+  },
+  "m.gs1.001__B": {
+    "c.concept": 2.5,
+    "c.evidence": 3.5,
+    "c.balance": 1.5
+  },
+  "m.gs1.001__C": {
+    "c.concept": 2,
+    "c.evidence": 3.5,
+    "c.balance": 2.5
+  },
+  "m.gs1.001__D": {
+    "c.concept": 2.5,
+    "c.evidence": 3.5,
+    "c.balance": 2.5
+  },
+  "m.gs1.001__E": {
+    "c.concept": 0,
+    "c.evidence": 1,
+    "c.balance": 0
+  },
+  "m.gs1.002__A": {
+    "c.narrative": 2.5,
+    "c.social": 2.5,
+    "c.assessment": 2.5
+  },
+  "m.gs1.002__B": {
+    "c.narrative": 2.5,
+    "c.social": 1,
+    "c.assessment": 2
+  },
+  "m.gs1.002__C": {
+    "c.narrative": 2.5,
+    "c.social": 3.5,
+    "c.assessment": 0.5
+  },
+  "m.gs1.002__D": {
+    "c.narrative": 2.5,
+    "c.social": 3.5,
+    "c.assessment": 3
+  },
+  "m.gs1.002__E": {
+    "c.narrative": 1,
+    "c.social": 0,
+    "c.assessment": 2
+  },
+  "m.gs2.001__A": {
+    "c.frame": 2,
+    "c.mech": 4.5,
+    "c.critique": 3.5,
+    "c.structure": 2
+  },
+  "m.gs2.001__B": {
+    "c.frame": 2,
+    "c.mech": 3,
+    "c.critique": 0,
+    "c.structure": 2
+  },
+  "m.gs2.001__C": {
+    "c.frame": 2,
+    "c.mech": 4.5,
+    "c.critique": 3.5,
+    "c.structure": 0.5
+  },
+  "m.gs2.001__D": {
+    "c.frame": 2.5,
+    "c.mech": 3,
+    "c.critique": 2.5,
+    "c.structure": 2
+  },
+  "m.gs2.001__E": {
+    "c.frame": 0,
+    "c.mech": 1,
+    "c.critique": 0,
+    "c.structure": 2
+  },
+  "m.gs2.002__A": {
+    "c.origin": 3.5,
+    "c.defence": 1,
+    "c.critique": 3.5,
+    "c.reform": 3.5
+  },
+  "m.gs2.002__B": {
+    "c.origin": 2.5,
+    "c.defence": 1,
+    "c.critique": 2,
+    "c.reform": 2.5
+  },
+  "m.gs2.002__C": {
+    "c.origin": 3.5,
+    "c.defence": 1,
+    "c.critique": 3,
+    "c.reform": 3.5
+  },
+  "m.gs2.002__D": {
+    "c.origin": 2.5,
+    "c.defence": 2,
+    "c.critique": 2.5,
+    "c.reform": 2.5
+  },
+  "m.gs2.002__E": {
+    "c.origin": 1,
+    "c.defence": 0,
+    "c.critique": 1,
+    "c.reform": 0
+  },
+  "m.gs3.001__A": {
+    "c.context": 2.5,
+    "c.tensions": 4.5,
+    "c.equity": 2.5,
+    "c.solutions": 3.5
+  },
+  "m.gs3.001__B": {
+    "c.context": 2.5,
+    "c.tensions": 4.5,
+    "c.equity": 0,
+    "c.solutions": 3.5
+  },
+  "m.gs3.001__C": {
+    "c.context": 2.5,
+    "c.tensions": 3,
+    "c.equity": 2.5,
+    "c.solutions": 3.5
+  },
+  "m.gs3.001__D": {
+    "c.context": 2.5,
+    "c.tensions": 4.5,
+    "c.equity": 2.5,
+    "c.solutions": 3.5
+  },
+  "m.gs3.001__E": {
+    "c.context": 1,
+    "c.tensions": 0,
+    "c.equity": 0,
+    "c.solutions": 0
+  },
+  "m.gs3.002__A": {
+    "c.diagnosis": 4.5,
+    "c.evidence": 2.5,
+    "c.policy": 4.5,
+    "c.structure": 2
+  },
+  "m.gs3.002__B": {
+    "c.diagnosis": 4.5,
+    "c.evidence": 2.5,
+    "c.policy": 0,
+    "c.structure": 2
+  },
+  "m.gs3.002__C": {
+    "c.diagnosis": 4.5,
+    "c.evidence": 2,
+    "c.policy": 4.5,
+    "c.structure": 0.5
+  },
+  "m.gs3.002__D": {
+    "c.diagnosis": 3,
+    "c.evidence": 2,
+    "c.policy": 3,
+    "c.structure": 2
+  },
+  "m.gs3.002__E": {
+    "c.diagnosis": 0,
+    "c.evidence": 0,
+    "c.policy": 1,
+    "c.structure": 2
+  },
+  "m.gs4.001__A": {
+    "c.stakeholders": 2.5,
+    "c.dilemma": 3.5,
+    "c.action": 4.5,
+    "c.values": 2.5
+  },
+  "m.gs4.001__B": {
+    "c.stakeholders": 2.5,
+    "c.dilemma": 3.5,
+    "c.action": 1,
+    "c.values": 1
+  },
+  "m.gs4.001__C": {
+    "c.stakeholders": 2.5,
+    "c.dilemma": 3,
+    "c.action": 4.5,
+    "c.values": 1.5
+  },
+  "m.gs4.001__D": {
+    "c.stakeholders": 2,
+    "c.dilemma": 2.5,
+    "c.action": 3,
+    "c.values": 2
+  },
+  "m.gs4.001__E": {
+    "c.stakeholders": 1.5,
+    "c.dilemma": 0,
+    "c.action": 1,
+    "c.values": 1
+  },
+  "m.gs4.002__A": {
+    "c.concept": 2.5,
+    "c.apply": 3.5,
+    "c.judgement": 2.5
+  },
+  "m.gs4.002__B": {
+    "c.concept": 2.5,
+    "c.apply": 3.5,
+    "c.judgement": 2.5
+  },
+  "m.gs4.002__C": {
+    "c.concept": 2.5,
+    "c.apply": 3.5,
+    "c.judgement": 0.5
+  },
+  "m.gs4.002__D": {
+    "c.concept": 2.5,
+    "c.apply": 3.5,
+    "c.judgement": 3
+  },
+  "m.gs4.002__E": {
+    "c.concept": 2.5,
+    "c.apply": 1,
+    "c.judgement": 2.5
+  }
+}

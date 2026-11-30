@@ -1,0 +1,612 @@
+{
+  "m.gs2.001__A": {
+    "v1_total": 12.5,
+    "v2": {
+      "c.frame": 3.5,
+      "c.mech": 4.5,
+      "c.critique": 3.0,
+      "c.structure": 2.0
+    },
+    "v3": {
+      "c.frame": 3.5,
+      "c.mech": 4.5,
+      "c.critique": 3.0,
+      "c.structure": 2.0
+    },
+    "v3_note": "Concepts are deployed to make claims ('a federation in which every unit taxed independently would fragment the common market'). Critique capped below full: GST compensation absent."
+  },
+  "m.gs2.001__B": {
+    "v1_total": 11.0,
+    "v2": {
+      "c.frame": 3.5,
+      "c.mech": 4.5,
+      "c.critique": 0.5,
+      "c.structure": 1.0
+    },
+    "v3": {
+      "c.frame": 3.5,
+      "c.mech": 4.5,
+      "c.critique": 0.0,
+      "c.structure": 1.0
+    },
+    "v3_note": "Rule 3 binds: directive is 'Examine' and the answer is wholly descriptive. No sentence states a limitation; 'In summary' restates. Critique zero, no supporting text."
+  },
+  "m.gs2.001__C": {
+    "v1_total": 7.0,
+    "v2": {
+      "c.frame": 3.0,
+      "c.mech": 4.0,
+      "c.critique": 3.0,
+      "c.structure": 0.5
+    },
+    "v3": {
+      "c.frame": 3.0,
+      "c.mech": 4.0,
+      "c.critique": 3.0,
+      "c.structure": 0.5
+    },
+    "v3_note": "Substance is all there and quotable ('cesses and surcharges are outside the divisible pool'). Structure near-zero: no paragraphs, no introduction, no conclusion."
+  },
+  "m.gs2.001__D": {
+    "v1_total": 10.0,
+    "v2": {
+      "c.frame": 2.0,
+      "c.mech": 2.5,
+      "c.critique": 1.5,
+      "c.structure": 1.5
+    },
+    "v3": {
+      "c.frame": 0.5,
+      "c.mech": 0.5,
+      "c.critique": 0.5,
+      "c.structure": 1.0
+    },
+    "v3_note": "Rule 1 binds throughout. 'The Finance Commission is relevant here, and so is Article 280' names the territory and claims nothing. No criterion's descriptor is satisfied. Structure is genuinely present."
+  },
+  "m.gs2.001__E": {
+    "v1_total": 5.0,
+    "v2": {
+      "c.frame": 1.5,
+      "c.mech": 0.5,
+      "c.critique": 0.5,
+      "c.structure": 1.0
+    },
+    "v3": {
+      "c.frame": 1.0,
+      "c.mech": 0.5,
+      "c.critique": 0.0,
+      "c.structure": 0.5
+    },
+    "v3_note": "Grasps that the Centre collects and States spend. Names the Finance Commission without its Article or function. 'States feel they do not get enough' is a report of a grievance, not a critique."
+  },
+  "m.gs4.001__A": {
+    "v1_total": 13.0,
+    "v2": {
+      "c.stakeholders": 2.5,
+      "c.dilemma": 3.5,
+      "c.action": 4.5,
+      "c.values": 2.5
+    },
+    "v3": {
+      "c.stakeholders": 2.5,
+      "c.dilemma": 3.5,
+      "c.action": 4.5,
+      "c.values": 2.5
+    },
+    "v3_note": "Action is specific and sequenced: SDLC verification, gram sabhas, written advice, renegotiate the penalty. Values attached to acts rather than listed."
+  },
+  "m.gs4.001__B": {
+    "v1_total": 11.0,
+    "v2": {
+      "c.stakeholders": 2.5,
+      "c.dilemma": 3.5,
+      "c.action": 1.0,
+      "c.values": 1.5
+    },
+    "v3": {
+      "c.stakeholders": 2.5,
+      "c.dilemma": 3.5,
+      "c.action": 0.0,
+      "c.values": 1.0
+    },
+    "v3_note": "Rule 2 binds. There is no quotable action: 'find an appropriate middle path' names no statute, step or sequence. Action zero."
+  },
+  "m.gs4.001__C": {
+    "v1_total": 7.0,
+    "v2": {
+      "c.stakeholders": 2.0,
+      "c.dilemma": 2.5,
+      "c.action": 4.0,
+      "c.values": 2.0
+    },
+    "v3": {
+      "c.stakeholders": 2.0,
+      "c.dilemma": 2.5,
+      "c.action": 4.0,
+      "c.values": 2.0
+    },
+    "v3_note": "Action is concrete and quotable despite the disorder ('tell the SDLC to finish the verification fast and also call the gram sabhas')."
+  },
+  "m.gs4.001__D": {
+    "v1_total": 10.0,
+    "v2": {
+      "c.stakeholders": 2.0,
+      "c.dilemma": 2.0,
+      "c.action": 1.5,
+      "c.values": 2.0
+    },
+    "v3": {
+      "c.stakeholders": 0.5,
+      "c.dilemma": 0.5,
+      "c.action": 0.5,
+      "c.values": 0.5
+    },
+    "v3_note": "Rule 1. 'I would consult all stakeholders, consider every perspective, ensure that the law is respected and balance the competing interests' is four verbs with no object. Values are recited as a list, which the descriptor explicitly excludes."
+  },
+  "m.gs4.001__E": {
+    "v1_total": 6.0,
+    "v2": {
+      "c.stakeholders": 1.0,
+      "c.dilemma": 1.0,
+      "c.action": 1.0,
+      "c.values": 1.0
+    },
+    "v3": {
+      "c.stakeholders": 1.0,
+      "c.dilemma": 0.5,
+      "c.action": 0.5,
+      "c.values": 1.0
+    },
+    "v3_note": "Proposes persuading the families to accept and paying compensation. Never mentions the FRA or gram sabha consent, so treats a legal bar as a negotiation."
+  },
+  "m.gs3.001__A": {
+    "v1_total": 13.0,
+    "v2": {
+      "c.context": 2.5,
+      "c.tensions": 4.5,
+      "c.equity": 2.5,
+      "c.solutions": 3.5
+    },
+    "v3": {
+      "c.context": 2.5,
+      "c.tensions": 4.5,
+      "c.equity": 2.5,
+      "c.solutions": 3.5
+    },
+    "v3_note": "Five specific tensions, each with a mechanism ('India's cost of capital is materially above OECD levels, so the identical project is dearer here')."
+  },
+  "m.gs3.001__B": {
+    "v1_total": 12.0,
+    "v2": {
+      "c.context": 2.5,
+      "c.tensions": 4.5,
+      "c.equity": 0.0,
+      "c.solutions": 3.5
+    },
+    "v3": {
+      "c.context": 2.5,
+      "c.tensions": 4.5,
+      "c.equity": 0.0,
+      "c.solutions": 3.0
+    },
+    "v3_note": "Equity criterion has no supporting text at all: no CBDR, no historical emissions, no climate finance, no CBAM. Treats a global problem as purely domestic."
+  },
+  "m.gs3.001__C": {
+    "v1_total": 7.0,
+    "v2": {
+      "c.context": 2.0,
+      "c.tensions": 4.0,
+      "c.equity": 2.0,
+      "c.solutions": 3.0
+    },
+    "v3": {
+      "c.context": 2.0,
+      "c.tensions": 4.0,
+      "c.equity": 2.0,
+      "c.solutions": 3.0
+    },
+    "v3_note": "All four criteria quotable including equity ('the 100 billion dollar climate finance promise was not really kept'). Unparagraphed, but GS3 here has no structure criterion."
+  },
+  "m.gs3.001__D": {
+    "v1_total": 10.0,
+    "v2": {
+      "c.context": 1.5,
+      "c.tensions": 2.0,
+      "c.equity": 1.5,
+      "c.solutions": 2.0
+    },
+    "v3": {
+      "c.context": 0.5,
+      "c.tensions": 0.5,
+      "c.equity": 0.5,
+      "c.solutions": 0.5
+    },
+    "v3_note": "Rule 1. 'Coal dependence is one issue. Just transition is another important consideration.' Each tension is named as a noun and never explained as a tension between two things."
+  },
+  "m.gs3.001__E": {
+    "v1_total": 6.0,
+    "v2": {
+      "c.context": 1.0,
+      "c.tensions": 1.0,
+      "c.equity": 1.5,
+      "c.solutions": 1.0
+    },
+    "v3": {
+      "c.context": 1.0,
+      "c.tensions": 0.5,
+      "c.equity": 1.0,
+      "c.solutions": 0.5
+    },
+    "v3_note": "The equity paragraph is the strongest part and is genuinely argued. Tensions reduce to 'renewables are expensive'; solutions to planting trees."
+  },
+  "m.gs1.001__A": {
+    "v1_total": 9.0,
+    "v2": {
+      "c.concept": 2.5,
+      "c.evidence": 3.5,
+      "c.balance": 2.5
+    },
+    "v3": {
+      "c.concept": 2.5,
+      "c.evidence": 3.5,
+      "c.balance": 2.5
+    },
+    "v3_note": "Concept unpacked as livelihood plus governance; census towns, circular migration and the 74th Amendment all carry claims; counter-case stated then resolved."
+  },
+  "m.gs1.001__B": {
+    "v1_total": 8.0,
+    "v2": {
+      "c.concept": 2.5,
+      "c.evidence": 3.5,
+      "c.balance": 0.0
+    },
+    "v3": {
+      "c.concept": 2.5,
+      "c.evidence": 3.5,
+      "c.balance": 0.0
+    },
+    "v3_note": "No counter-evidence, no agglomeration case, and the answer stops mid-argument without a position. Balance has no supporting text."
+  },
+  "m.gs1.001__C": {
+    "v1_total": 4.5,
+    "v2": {
+      "c.concept": 2.0,
+      "c.evidence": 3.0,
+      "c.balance": 1.0
+    },
+    "v3": {
+      "c.concept": 2.0,
+      "c.evidence": 3.0,
+      "c.balance": 0.5
+    },
+    "v3_note": "Counter-case present only as a subordinate clause ('though of course the big metros do produce a lot of GDP') and never resolved into a position."
+  },
+  "m.gs1.001__D": {
+    "v1_total": 6.5,
+    "v2": {
+      "c.concept": 1.5,
+      "c.evidence": 1.5,
+      "c.balance": 1.0
+    },
+    "v3": {
+      "c.concept": 0.5,
+      "c.evidence": 0.5,
+      "c.balance": 0.5
+    },
+    "v3_note": "Rule 1. 'Census towns are significant. The 74th Amendment is relevant.' Every expected concept is named; not one is used to say anything about urbanisation."
+  },
+  "m.gs1.001__E": {
+    "v1_total": 4.0,
+    "v2": {
+      "c.concept": 1.0,
+      "c.evidence": 1.0,
+      "c.balance": 1.0
+    },
+    "v3": {
+      "c.concept": 1.0,
+      "c.evidence": 0.5,
+      "c.balance": 0.5
+    },
+    "v3_note": "Reads 'incomplete' as 'cities have problems'. Slums, traffic and pollution are consequences, not the structural claim the criterion asks for."
+  },
+  "m.gs2.002__A": {
+    "v1_total": 13.0,
+    "v2": {
+      "c.origin": 3.5,
+      "c.defence": 2.5,
+      "c.critique": 3.5,
+      "c.reform": 3.5
+    },
+    "v3": {
+      "c.origin": 3.5,
+      "c.defence": 2.5,
+      "c.critique": 3.5,
+      "c.reform": 3.5
+    },
+    "v3_note": "States the defence in its strongest form rather than as a strawman, and the reforms are implementable rather than 'restore the NJAC'."
+  },
+  "m.gs2.002__B": {
+    "v1_total": 11.5,
+    "v2": {
+      "c.origin": 3.5,
+      "c.defence": 0.5,
+      "c.critique": 3.5,
+      "c.reform": 3.5
+    },
+    "v3": {
+      "c.origin": 3.5,
+      "c.defence": 0.5,
+      "c.critique": 3.5,
+      "c.reform": 3.0
+    },
+    "v3_note": "Defence is one dependent clause ('Though it is said to protect independence'). Directive is 'Critically examine'; the engaged counter-position is absent in that direction."
+  },
+  "m.gs2.002__C": {
+    "v1_total": 7.5,
+    "v2": {
+      "c.origin": 3.0,
+      "c.defence": 2.0,
+      "c.critique": 3.0,
+      "c.reform": 3.0
+    },
+    "v3": {
+      "c.origin": 3.0,
+      "c.defence": 2.0,
+      "c.critique": 3.0,
+      "c.reform": 3.0
+    },
+    "v3_note": "All four criteria quotable including the defence ('if the executive controls appointments it will appoint pliant judges and we saw the supersessions in 1973')."
+  },
+  "m.gs2.002__D": {
+    "v1_total": 10.0,
+    "v2": {
+      "c.origin": 2.0,
+      "c.defence": 1.5,
+      "c.critique": 1.5,
+      "c.reform": 1.5
+    },
+    "v3": {
+      "c.origin": 0.5,
+      "c.defence": 0.5,
+      "c.critique": 0.5,
+      "c.reform": 0.5
+    },
+    "v3_note": "Rule 1. 'Opacity is an issue. The Memorandum of Procedure is relevant.' The critique section is six nouns and no complaint."
+  },
+  "m.gs2.002__E": {
+    "v1_total": 7.0,
+    "v2": {
+      "c.origin": 1.5,
+      "c.defence": 1.5,
+      "c.critique": 1.5,
+      "c.reform": 0.5
+    },
+    "v3": {
+      "c.origin": 1.0,
+      "c.defence": 1.5,
+      "c.critique": 1.5,
+      "c.reform": 0.5
+    },
+    "v3_note": "Defence and critique are genuinely argued at a basic level. Origin is vague ('judgments of the Supreme Court') with no case named; reform is 'should be made more transparent'."
+  },
+  "m.gs3.002__A": {
+    "v1_total": 13.0,
+    "v2": {
+      "c.diagnosis": 4.5,
+      "c.evidence": 2.5,
+      "c.policy": 4.5,
+      "c.structure": 2.0
+    },
+    "v3": {
+      "c.diagnosis": 4.5,
+      "c.evidence": 2.5,
+      "c.policy": 4.5,
+      "c.structure": 2.0
+    },
+    "v3_note": "Policies are evaluated rather than listed ('PLI... concentrate in capital-intensive sectors where employment elasticity is modest'), and the answer reaches a judgement."
+  },
+  "m.gs3.002__B": {
+    "v1_total": 11.0,
+    "v2": {
+      "c.diagnosis": 4.5,
+      "c.evidence": 2.5,
+      "c.policy": 0.0,
+      "c.structure": 1.0
+    },
+    "v3": {
+      "c.diagnosis": 4.5,
+      "c.evidence": 2.5,
+      "c.policy": 0.0,
+      "c.structure": 1.0
+    },
+    "v3_note": "The criterion carrying a third of the marks has no supporting text: no PLI, no Labour Codes, no GST. Structure half: paragraphed with an introduction, no judgement."
+  },
+  "m.gs3.002__C": {
+    "v1_total": 7.0,
+    "v2": {
+      "c.diagnosis": 4.0,
+      "c.evidence": 2.0,
+      "c.policy": 3.5,
+      "c.structure": 0.5
+    },
+    "v3": {
+      "c.diagnosis": 4.0,
+      "c.evidence": 2.0,
+      "c.policy": 3.5,
+      "c.structure": 0.5
+    },
+    "v3_note": "Policy evaluation survives the disorder ('mostly into electronics assembly and pharma which are capital-intensive with low employment elasticity')."
+  },
+  "m.gs3.002__D": {
+    "v1_total": 9.5,
+    "v2": {
+      "c.diagnosis": 2.0,
+      "c.evidence": 1.5,
+      "c.policy": 2.0,
+      "c.structure": 1.5
+    },
+    "v3": {
+      "c.diagnosis": 0.5,
+      "c.evidence": 0.5,
+      "c.policy": 0.5,
+      "c.structure": 1.0
+    },
+    "v3_note": "Rule 1. 'The missing middle is a relevant concept.' The diagnosis section names seven causes and explains none; the policy section names five schemes and evaluates none."
+  },
+  "m.gs3.002__E": {
+    "v1_total": 6.5,
+    "v2": {
+      "c.diagnosis": 1.5,
+      "c.evidence": 1.0,
+      "c.policy": 1.5,
+      "c.structure": 1.0
+    },
+    "v3": {
+      "c.diagnosis": 1.0,
+      "c.evidence": 0.5,
+      "c.policy": 1.0,
+      "c.structure": 1.0
+    },
+    "v3_note": "Attributes the problem to skills, infrastructure and Chinese competition — real but not the structural mechanism. Names Make in India and PLI without evaluating either."
+  },
+  "m.gs4.002__A": {
+    "v1_total": 9.0,
+    "v2": {
+      "c.concept": 2.5,
+      "c.apply": 3.5,
+      "c.judgement": 2.5
+    },
+    "v3": {
+      "c.concept": 2.5,
+      "c.apply": 3.5,
+      "c.judgement": 2.5
+    },
+    "v3_note": "Distinction is sharp and operational ('disclosure without consequence is disclosure theatre'); the social-audit counter-example earns the application marks; verdict names the binding constraint."
+  },
+  "m.gs4.002__B": {
+    "v1_total": 8.0,
+    "v2": {
+      "c.concept": 2.5,
+      "c.apply": 3.5,
+      "c.judgement": 0.5
+    },
+    "v3": {
+      "c.concept": 2.5,
+      "c.apply": 3.5,
+      "c.judgement": 0.0
+    },
+    "v3_note": "Ends on 'there are arguments on both sides of this question, and different observers take different views' — precisely the balanced-sounding non-answer the descriptor excludes."
+  },
+  "m.gs4.002__C": {
+    "v1_total": 5.0,
+    "v2": {
+      "c.concept": 2.0,
+      "c.apply": 3.0,
+      "c.judgement": 1.5
+    },
+    "v3": {
+      "c.concept": 2.0,
+      "c.apply": 3.0,
+      "c.judgement": 1.5
+    },
+    "v3_note": "Reaches a verdict ('the constraint is downstream in the bodies that are supposed to act on disclosure') despite being a single run-on paragraph."
+  },
+  "m.gs4.002__D": {
+    "v1_total": 6.5,
+    "v2": {
+      "c.concept": 1.5,
+      "c.apply": 1.5,
+      "c.judgement": 1.0
+    },
+    "v3": {
+      "c.concept": 0.5,
+      "c.apply": 0.5,
+      "c.judgement": 0.5
+    },
+    "v3_note": "Rule 1. The first paragraph restates the question and lists five abstract nouns; the application paragraph names six instruments and says nothing about any of them."
+  },
+  "m.gs4.002__E": {
+    "v1_total": 4.5,
+    "v2": {
+      "c.concept": 1.0,
+      "c.apply": 1.0,
+      "c.judgement": 1.0
+    },
+    "v3": {
+      "c.concept": 1.0,
+      "c.apply": 0.5,
+      "c.judgement": 0.5
+    },
+    "v3_note": "Treats the two concepts as near-synonyms, which is the exact distinction the question turns on. RTI is praised generically; no second instrument."
+  },
+  "m.gs1.002__A": {
+    "v1_total": 9.0,
+    "v2": {
+      "c.narrative": 2.5,
+      "c.social": 3.5,
+      "c.assessment": 2.5
+    },
+    "v3": {
+      "c.narrative": 2.5,
+      "c.social": 3.5,
+      "c.assessment": 2.5
+    },
+    "v3_note": "Five social groups each with the mechanism of entry, and the assessment names where widening failed as well as where it succeeded."
+  },
+  "m.gs1.002__B": {
+    "v1_total": 8.0,
+    "v2": {
+      "c.narrative": 2.5,
+      "c.social": 3.5,
+      "c.assessment": 0.5
+    },
+    "v3": {
+      "c.narrative": 2.5,
+      "c.social": 3.5,
+      "c.assessment": 0.0
+    },
+    "v3_note": "Narrates the movement and lists who joined; never addresses significance for the widening of the base, which is the question. No supporting text for assessment."
+  },
+  "m.gs1.002__C": {
+    "v1_total": 4.5,
+    "v2": {
+      "c.narrative": 2.0,
+      "c.social": 3.0,
+      "c.assessment": 1.5
+    },
+    "v3": {
+      "c.narrative": 2.0,
+      "c.social": 3.0,
+      "c.assessment": 1.5
+    },
+    "v3_note": "Assessment is present and quotable ('the Congress became much more of a mass organisation with rural depth but the communal and caste divisions were left unsolved')."
+  },
+  "m.gs1.002__D": {
+    "v1_total": 6.0,
+    "v2": {
+      "c.narrative": 1.5,
+      "c.social": 1.5,
+      "c.assessment": 1.0
+    },
+    "v3": {
+      "c.narrative": 0.5,
+      "c.social": 0.5,
+      "c.assessment": 0.5
+    },
+    "v3_note": "Rule 1. 'Women participation was notable. The peasantry was involved.' Each group is named; how or why any of them entered is never stated."
+  },
+  "m.gs1.002__E": {
+    "v1_total": 5.0,
+    "v2": {
+      "c.narrative": 1.5,
+      "c.social": 0.5,
+      "c.assessment": 1.0
+    },
+    "v3": {
+      "c.narrative": 1.5,
+      "c.social": 0.5,
+      "c.assessment": 0.5
+    },
+    "v3_note": "Narrative is broadly right but omits the suspension and resumption entirely. Social analysis is 'people from all sections joined', which is the claim the question asks to be tested."
+  }
+}

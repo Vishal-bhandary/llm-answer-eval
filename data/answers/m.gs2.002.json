@@ -1,0 +1,65 @@
+{
+  "questionId": "m.gs2.002",
+  "answers": [
+    {
+      "id": "m.gs2.002__A",
+      "band": "A_strong",
+      "construction": {
+        "c.origin": 0.9,
+        "c.defence": 0.9,
+        "c.critique": 0.9,
+        "c.reform": 0.85
+      },
+      "constructionNote": "Traces the Three Judges Cases and the NJAC, states the strongest version of the defence rather than a strawman, criticises procedurally rather than ideologically, and proposes implementable reforms that are not simply 'bring back the NJAC'.",
+      "text": "The collegium is not in the Constitution. Articles 124 and 217 require the President to appoint judges after consultation with the Chief Justice; the Second and Third Judges Cases of 1993 and 1998 read consultation as concurrence and vested primacy in a collegium of senior judges. When Parliament sought to replace it through the Ninety-ninth Amendment and the NJAC Act, the Supreme Court struck both down in 2015 as violating the basic structure.\n\nThe defence is serious and deserves its strongest form. Appointments controlled by the executive invite appointments that reward pliancy, and India has the 1973 supersessions on record. The judiciary is the only forum in which the State can be held to its own law, and the mechanism selecting its members cannot sit in the gift of the litigant that appears before it most often.\n\nThe criticism is equally serious, and it is procedural rather than ideological. The collegium publishes no criteria against which candidates are assessed, has no secretariat, no permanent record and no research capacity. The Memorandum of Procedure has been unsettled since 2015, producing stalemates in which the government sits on recommendations - an effective veto exercised through delay. Representation of women and of SC, ST and OBC communities remains low.\n\nReform need not revive the NJAC. A professionally staffed permanent secretariat, published eligibility criteria and written reasons, timelines binding on both the collegium and the government with reiteration deemed final after a fixed period, and an annual diversity report would address opacity without transferring primacy. Independence is protected by the source of the decision; legitimacy is earned by the reasons given for it."
+    },
+    {
+      "id": "m.gs2.002__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.origin": 0.85,
+        "c.defence": 0.15,
+        "c.critique": 0.9,
+        "c.reform": 0.8
+      },
+      "constructionNote": "Origin, critique and reform are handled well. The 'case for the system' criterion is almost entirely absent - the defence is dismissed in one dependent clause rather than stated. The directive is 'Critically examine', which requires both sides; this answer is one-sided in the opposite direction from the usual failure.",
+      "text": "The collegium system has no textual basis in the Constitution. Articles 124 and 217 speak only of consultation with the Chief Justice of India. The Second Judges Case in 1993 and the Third Judges Case in 1998 interpreted consultation to mean concurrence and created a collegium of the Chief Justice and senior judges with primacy over appointments. In 2015 the Supreme Court struck down the Ninety-ninth Amendment and the National Judicial Appointments Commission Act as violative of the basic structure.\n\nThough it is said to protect independence, the system's failures are substantial and well documented. No criteria for selection are published, so neither candidates nor the public can know on what basis a judge is chosen or passed over. There is no permanent secretariat, no institutional memory and no capacity to verify records. The Memorandum of Procedure has remained unsettled since 2015, and in the resulting vacuum the government simply withholds action on recommendations, exercising a veto through delay that it lost in open argument. Representation of women, Scheduled Castes, Scheduled Tribes and Other Backward Classes on the higher judiciary remains persistently low, and the appearance of judicial dynasties corrodes public confidence.\n\nReforms are available without reviving the NJAC. A permanent secretariat with professional staff should compile and verify candidate records. Eligibility criteria should be published and written reasons recorded for both selection and supersession. Timelines should bind the collegium and the government alike, with reiterated recommendations deemed final after a fixed period. An annual report on the composition of the higher judiciary should be laid before Parliament."
+    },
+    {
+      "id": "m.gs2.002__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.origin": 0.75,
+        "c.defence": 0.7,
+        "c.critique": 0.75,
+        "c.reform": 0.7
+      },
+      "constructionNote": "Material across all four criteria, delivered as an undifferentiated block with no introduction, no paragraphing and no conclusion.",
+      "text": "The collegium is not written in the Constitution at all, Articles 124 and 217 only say consultation with the CJI but the Second Judges Case 1993 and Third Judges Case 1998 said consultation means concurrence and gave primacy to a collegium of senior judges, and when Parliament tried to change this with the 99th Amendment and the NJAC Act the Supreme Court struck it down in 2015 saying it violated the basic structure, the argument for the collegium is genuine because if the executive controls appointments it will appoint pliant judges and we saw the supersessions in 1973, and the judiciary is the only place where the government can be held to the law so the government should not choose who sits there, but the problems are also real, there are no published criteria so nobody knows why one person is chosen and another is not, there is no secretariat and no records, the Memorandum of Procedure has been stuck since 2015 and the government just sits on recommendations which is a veto by delay, and representation of women and SC ST OBC judges is very low, the fixes do not need the NJAC back, you could have a permanent secretariat with proper staff, published criteria and written reasons, timelines binding on both sides with reiteration being final after a fixed time, and an annual diversity report."
+    },
+    {
+      "id": "m.gs2.002__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.origin": 0.25,
+        "c.defence": 0.2,
+        "c.critique": 0.2,
+        "c.reform": 0.2
+      },
+      "constructionNote": "All expected concepts present - Three Judges Cases, Articles 124 and 217, NJAC, Ninety-ninth Amendment, basic structure, judicial independence, supersession, opacity, Memorandum of Procedure, diversity, secretariat, timelines - with no argument constructed from any of them.",
+      "text": "The collegium system of judicial appointments is an important topic. The Three Judges Cases are relevant here. Article 124 and Article 217 are the constitutional provisions. The NJAC and the Ninety-ninth Amendment are also significant. The basic structure doctrine applies.\n\nThere is a case for the system. Judicial independence is important. Executive interference is a concern. Supersession has happened before. Separation of powers is a relevant principle.\n\nThere is also a case against. Opacity is an issue. The Memorandum of Procedure is relevant. Diversity is a consideration. Accountability matters. Nepotism has been alleged. Delay is a problem.\n\nSeveral reforms can be considered. A permanent secretariat is one option. Published criteria would help. Timelines are important. Transparency is needed. Diversity targets could be set.\n\nIn conclusion, the collegium system has both advantages and disadvantages. A balanced approach is needed that preserves judicial independence while also ensuring transparency and accountability. All stakeholders including the judiciary, the executive and civil society must work together to find an acceptable solution."
+    },
+    {
+      "id": "m.gs2.002__E",
+      "band": "E_weak",
+      "construction": {
+        "c.origin": 0.3,
+        "c.defence": 0.35,
+        "c.critique": 0.35,
+        "c.reform": 0.2
+      },
+      "constructionNote": "Knows what the collegium is and that it is criticised for opacity, but gets the constitutional history vague ('a Supreme Court judgment'), never names the Three Judges Cases or the NJAC, and the reform is 'make it more transparent'.",
+      "text": "The collegium system is the method by which judges of the Supreme Court and the High Courts are appointed in India. Under this system the Chief Justice of India along with the senior-most judges recommends names for appointment, and the government then processes these recommendations. This system was created by judgments of the Supreme Court rather than by the Constitution itself.\n\nThe main argument in favour of the collegium is that it protects the independence of the judiciary. If the government were to appoint judges directly, it might choose people who are favourable to it, and then citizens would not get justice in cases against the government. Independence of the judiciary is part of the basic structure of the Constitution.\n\nHowever the system is also criticised. The biggest complaint is that it is not transparent. The meetings are not public and the reasons for choosing a particular judge are not given. Critics say that judges appoint their own relatives and friends, which is not fair to other deserving lawyers. There are also long delays in appointments which leads to vacancies and pendency of cases.\n\nTherefore the collegium system should be made more transparent and accountable so that the best judges are appointed and public confidence in the judiciary is maintained. Both the judiciary and the government should cooperate in this matter."
+    }
+  ]
+}

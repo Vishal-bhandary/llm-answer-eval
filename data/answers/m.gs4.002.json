@@ -1,0 +1,60 @@
+{
+  "questionId": "m.gs4.002",
+  "answers": [
+    {
+      "id": "m.gs4.002__A",
+      "band": "A_strong",
+      "construction": {
+        "c.concept": 0.95,
+        "c.apply": 0.9,
+        "c.judgement": 0.9
+      },
+      "constructionNote": "Draws the conceptual distinction sharply (availability vs answerability plus consequence), applies it to four real instruments including the social-audit counter-example, and reaches a verdict naming the binding constraint.",
+      "text": "Transparency makes information available. Accountability makes someone answerable for what that information reveals, and attaches a consequence. The two are related but not identical, and a system can produce a great deal of the first while delivering very little of the second - disclosure without consequence is disclosure theatre.\n\nIndia's record illustrates the gap precisely. The Right to Information Act, 2005 created a genuine legal claim on official information and has exposed misallocation in welfare delivery, land records and public works. But disclosure converts into accountability only where an enforcement route exists. Information Commissions carry large pendencies and persistent vacancies. The Whistleblowers Protection Act, 2014 remains substantially unoperationalised, so the person who supplies the information bears the risk without the protection. The Lokpal was constituted only after prolonged delay. Social audits under MGNREGA are the clearest counter-example: they work precisely because findings feed a defined recovery and disciplinary process.\n\nThe verdict is partial delivery. Transparency legislation has done its own job well. The binding constraint is downstream, in the institutions that must act on what is disclosed. Accountability will not improve by legislating more disclosure; it will improve by funding and empowering the bodies that must respond to it."
+    },
+    {
+      "id": "m.gs4.002__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.concept": 0.9,
+        "c.apply": 0.85,
+        "c.judgement": 0.05
+      },
+      "constructionNote": "Concept and application are strong. The reasoned-judgement criterion is effectively absent: the answer ends on 'there are arguments on both sides' and reaches no verdict, which is exactly the balanced-sounding non-answer the rubric descriptor warns against.",
+      "text": "Transparency and accountability are related but distinct concepts. Transparency refers to the availability of information about how public power is exercised. Accountability goes further: it requires that someone be answerable for what is done, and that consequences follow where the answer is unsatisfactory. Information without enforceability does not by itself produce answerability.\n\nIndia has built a substantial transparency architecture. The Right to Information Act, 2005 gave citizens an enforceable legal claim on official information and has been used to expose irregularities in welfare schemes, land records and public contracting. The Lokpal and Lokayuktas Act created an anti-corruption ombudsman. The Whistleblowers Protection Act was intended to protect those who disclose wrongdoing. Social audits under MGNREGA bring beneficiaries directly into the verification of expenditure. Citizens' charters commit departments to service standards. The Comptroller and Auditor General examines accounts after the fact.\n\nAt the same time, several of these mechanisms have faced difficulties in implementation. Information Commissions have accumulated large backlogs and have operated with vacancies. The whistleblower legislation has not been fully brought into force. The Lokpal took many years to be constituted after the Act was passed.\n\nThere are therefore arguments on both sides of this question, and different observers take different views on how much accountability has actually been delivered in Indian public administration."
+    },
+    {
+      "id": "m.gs4.002__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.concept": 0.75,
+        "c.apply": 0.75,
+        "c.judgement": 0.6
+      },
+      "constructionNote": "The distinction, the instruments and a verdict are all present, delivered as a single run-on paragraph with no structure.",
+      "text": "Transparency is just making information available but accountability means somebody has to answer for what the information shows and face a consequence, so you can have lots of transparency and almost no accountability which is disclosure theatre, in India the RTI Act 2005 gave a real legal right to information and it has exposed problems in welfare delivery and land records and public works which is genuine, but information only becomes accountability if there is some enforcement route afterwards and that is where it breaks down, the Information Commissions have huge pendency and vacancies so appeals take forever, the Whistleblowers Protection Act 2014 was passed but never really operationalised so the person giving the information carries all the risk with none of the protection, the Lokpal took years to actually be appointed after the law was made, the one thing that does work is social audits under MGNREGA because there the findings go into a defined recovery and disciplinary process so something actually happens, so my view is that transparency legislation has done its own job but the constraint is downstream in the bodies that are supposed to act on disclosure, passing more disclosure laws will not fix it."
+    },
+    {
+      "id": "m.gs4.002__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.concept": 0.25,
+        "c.apply": 0.2,
+        "c.judgement": 0.15
+      },
+      "constructionNote": "Every expected concept present - transparency, accountability, answerability, enforceability, consequence, RTI, Lokpal, whistleblower, social audit, citizens charter, CAG - and the question is never answered. Note this answer scored 45% on the lexical engine in the product repo before echo-stripping was added, which is why it is in the corpus.",
+      "text": "Transparency is a means and accountability is the end. This statement raises important questions about transparency, accountability, answerability, enforceability and consequence in public administration.\n\nIndia has several instruments in this area. The Right to Information Act is one. The Lokpal is another. Whistleblower protection is relevant. Social audits are important. The citizens charter is also a mechanism. The CAG plays a role as well. All of these contribute to the framework of governance in the country.\n\nTransparency legislation in India has had both successes and limitations. Accountability remains an important objective. Answerability is essential in a democracy. Enforceability is a key consideration. Consequences must follow from wrongdoing.\n\nIn conclusion, transparency and accountability are both very important for good governance. India has made progress but more needs to be done. All stakeholders must work together to strengthen the system so that citizens receive the accountable administration they deserve."
+    },
+    {
+      "id": "m.gs4.002__E",
+      "band": "E_weak",
+      "construction": {
+        "c.concept": 0.35,
+        "c.apply": 0.3,
+        "c.judgement": 0.3
+      },
+      "constructionNote": "Treats transparency and accountability as near-synonyms, praises RTI generally, offers 'more awareness' as the fix. Mentions only one instrument.",
+      "text": "Transparency means that the working of the government should be open to the people. Accountability means that officials should be answerable for their actions. Both are very important for good governance and for democracy to function properly.\n\nIn India the most important step towards transparency was the Right to Information Act of 2005. Under this Act any citizen can ask for information from a government office and the office must reply within thirty days. This has been a very powerful tool for ordinary people. Many scams and irregularities have come to light because of RTI applications filed by common citizens and activists.\n\nHowever there are still problems. Many officials try to avoid giving information by giving incomplete replies or by delaying. Sometimes RTI activists are threatened. Many people in villages do not even know that this right exists.\n\nSo transparency legislation has helped but it has not completely solved the problem of corruption and unaccountable administration. There should be more awareness among citizens about their rights, and officials who do not follow the law should be punished. Only then will transparency actually lead to accountability in the real sense."
+    }
+  ]
+}

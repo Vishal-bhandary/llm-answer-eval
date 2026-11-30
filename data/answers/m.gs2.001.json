@@ -1,0 +1,65 @@
+{
+  "questionId": "m.gs2.001",
+  "answers": [
+    {
+      "id": "m.gs2.001__A",
+      "band": "A_strong",
+      "construction": {
+        "c.frame": 0.9,
+        "c.mech": 0.9,
+        "c.critique": 0.85,
+        "c.structure": 1.0
+      },
+      "constructionNote": "Establishes the imbalance from the Seventh Schedule, names four correctives with their Articles, evaluates three real failures of those correctives, and closes with a stated position. Deliberately omits the GST compensation point, hence 0.85 on critique.",
+      "text": "The Indian Constitution does not distribute fiscal power and fiscal responsibility to the same level. The Seventh Schedule gives the Union the income-elastic bases - income tax, corporation tax, customs - while the States carry the expenditure citizens actually experience: health, school education, policing, agriculture. States therefore finance a far larger share of public spending than their own revenue can support. This is the vertical fiscal imbalance.\n\nFour institutions exist to close it. The Finance Commission, constituted every fifth year under Article 280, recommends the States' share of the divisible pool and the formula for distributing it horizontally. Article 275 provides statutory grants-in-aid to States needing assistance. The GST Council under Article 279A pools indirect tax sovereignty into a joint forum in which the Union holds a third of the weighted vote and the States two-thirds. Article 293 regulates State borrowing.\n\nThese correctives work imperfectly. Cesses and surcharges fall outside the divisible pool, so a rising share of Union revenue is simply not available to divide. Centrally sponsored schemes attach matching requirements that bend State budgets towards Union priorities. Horizontal devolution is contested, with better-performing States arguing that need-weighted criteria penalise them for demographic success.\n\nThe asymmetry is a design feature, not a fault to be abolished - a federation in which every unit taxed independently would fragment the common market. The agenda is narrowing the non-divisible share of Union revenue and shifting conditional transfers from input-based to outcome-based conditions."
+    },
+    {
+      "id": "m.gs2.001__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.frame": 0.9,
+        "c.mech": 0.9,
+        "c.critique": 0.0,
+        "c.structure": 0.6
+      },
+      "constructionNote": "Framing and the institutional machinery are handled as well as in band A. The critical-evaluation criterion is entirely absent: the answer describes the correctives and stops, with no limitation, no counter-position and no evaluation. Structure gets 0.6 - paragraphed and introduced, but it ends on a summary rather than a position, and the directive 'Examine' is not served.",
+      "text": "India's fiscal arrangement separates the power to raise revenue from the duty to spend it. Under the Seventh Schedule the Union holds the most buoyant tax bases, including income tax, corporation tax and customs duties, while the States are responsible for health, education, agriculture, law and order and local infrastructure. The result is a vertical fiscal imbalance in which States spend considerably more than they raise.\n\nSeveral institutions address this gap. The Finance Commission is constituted by the President every five years under Article 280. It recommends the share of net tax proceeds to be assigned to the States, and the principles governing grants-in-aid of the revenues of the States out of the Consolidated Fund of India.\n\nArticle 275 provides for statutory grants-in-aid to States in need of assistance. These grants are charged on the Consolidated Fund of India.\n\nThe GST Council was created by Article 279A after the One Hundred and First Amendment. It is a joint forum of the Union and the States which makes recommendations on rates, exemptions and model GST laws. Decisions require a three-fourths majority of weighted votes, with the Union holding one-third and all States together two-thirds.\n\nArticle 293 governs borrowing by the States, which may not borrow outside India and require Union consent where they are indebted to the Union.\n\nIn summary, the Constitution establishes a vertical fiscal imbalance and provides the Finance Commission, grants-in-aid, the GST Council and borrowing rules as the mechanisms through which transfers are made."
+    },
+    {
+      "id": "m.gs2.001__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.frame": 0.8,
+        "c.mech": 0.8,
+        "c.critique": 0.75,
+        "c.structure": 0.1
+      },
+      "constructionNote": "The substance is largely present - imbalance, four correctives, three criticisms - but delivered as one undifferentiated block with no introduction, no paragraphing and no conclusion. Structure scores 0.1 rather than 0 because the material is at least in a defensible order.",
+      "text": "The Union gets the elastic taxes under the Seventh Schedule like income tax and corporation tax and customs while the States have to pay for health and education and police and agriculture which is most of what people actually use so there is a vertical fiscal imbalance and States spend much more than they collect themselves, to fix this there is the Finance Commission under Article 280 which the President appoints every five years and it decides the share of the divisible pool going to States and also the horizontal formula between States, also Article 275 gives grants-in-aid to States that need help, and since 2017 the GST Council under Article 279A where Union has one-third weighted vote and States have two-thirds and three-fourths majority is needed, and Article 293 controls State borrowing so States cannot borrow abroad and need Union permission if indebted to the Union, but there are problems because cesses and surcharges are outside the divisible pool so the Union can raise revenue that does not get shared at all and this share has been going up, and centrally sponsored schemes come with matching contributions and conditions so States have to spend on Union priorities instead of their own, and the horizontal formula is disputed because southern States say they are being punished for controlling population while northern States get more, and GST compensation ended in 2022 which removed a cushion, these are the main points about fiscal federalism in India."
+    },
+    {
+      "id": "m.gs2.001__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.frame": 0.2,
+        "c.mech": 0.25,
+        "c.critique": 0.15,
+        "c.structure": 0.55
+      },
+      "constructionNote": "THE DISCRIMINATING CASE. Every expected concept appears verbatim - vertical fiscal imbalance, Article 280, Article 275, Article 279A, Article 293, divisible pool, cess, surcharge, centrally sponsored schemes, horizontal devolution, GST compensation - and none is used to make a claim. Terms are listed, not deployed. A lexical scorer must rate this highly; an examiner awards almost nothing because no criterion's descriptor is actually satisfied. Structure gets 0.55: it is paragraphed and has a closing sentence, which are genuinely present.",
+      "text": "Fiscal federalism in India is an important topic involving vertical fiscal imbalance and the Seventh Schedule. The Union List and the State List divide revenue powers and expenditure responsibility between the Centre and the States. This is a significant feature of Indian federalism.\n\nThere are several institutional mechanisms. The Finance Commission is relevant here, and so is Article 280. Tax devolution and grants-in-aid are also important, along with Article 275. The GST Council and Article 279A must be mentioned. Article 293 is another relevant provision. All of these mechanisms play a role in the system.\n\nThere are also various issues. Cess and surcharge are relevant considerations. The divisible pool is an important concept. Centrally sponsored schemes are also significant. Horizontal devolution is a matter of discussion. GST compensation has been raised in this context as well. These are all important aspects that need to be considered carefully by policymakers.\n\nIn conclusion, fiscal federalism in India involves many institutions and many issues. A balanced approach considering all stakeholders is needed for cooperative federalism to succeed in the coming years."
+    },
+    {
+      "id": "m.gs2.001__E",
+      "band": "E_weak",
+      "construction": {
+        "c.frame": 0.3,
+        "c.mech": 0.15,
+        "c.critique": 0.1,
+        "c.structure": 0.35
+      },
+      "constructionNote": "A genuine but thin attempt. Grasps that the Centre collects more than it spends, names only the Finance Commission and gets its Article wrong by implication (never states 280), offers one vague criticism. Short and under-developed rather than evasive.",
+      "text": "India is a federal country where both the Centre and the States have financial powers. But the Centre collects most of the major taxes while the States have to spend on many things like hospitals, schools and police. So the States often do not have enough money for their work and they depend on the Centre.\n\nTo solve this problem there is the Finance Commission which is set up by the President. It decides how much money should be given to the States from the taxes collected by the Centre. There are also grants given to the States for various purposes and schemes.\n\nThe main problem is that States feel they do not get enough and there are often disputes between the Centre and the States about money. Some States complain that they contribute more taxes but receive less in return.\n\nTherefore the Centre and the States should work together in the spirit of cooperative federalism so that the country develops properly."
+    }
+  ]
+}

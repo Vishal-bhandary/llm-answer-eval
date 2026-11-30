@@ -1,0 +1,65 @@
+{
+  "questionId": "m.gs3.002",
+  "answers": [
+    {
+      "id": "m.gs3.002__A",
+      "band": "A_strong",
+      "construction": {
+        "c.diagnosis": 0.9,
+        "c.evidence": 0.85,
+        "c.policy": 0.9,
+        "c.structure": 1.0
+      },
+      "constructionNote": "Specific structural diagnosis including the missing middle and factor-price distortion, grounded in the GVA/employment pattern and the East Asian contrast, evaluates rather than lists each policy, and reaches a stated judgement on whether the mix matches the diagnosis.",
+      "text": "India's growth has been led by services, and manufacturing's share of both gross value added and employment has been broadly flat for two decades. This diverges sharply from the East Asian path, where manufacturing absorbed labour leaving agriculture before services expanded.\n\nThe causes are structural. India's firm size distribution has a missing middle: very many micro-enterprises, few mid-sized firms, a handful of large ones. Mid-sized firms are where labour-absorbing manufacturing usually happens, and regulatory thresholds have historically penalised crossing them, most visibly the provisions applying above 100 workers. Relative factor prices have favoured capital through subsidised credit and accelerated depreciation, in an economy with surplus labour. Logistics costs remain high as a share of value. The skilling system produces certificates poorly matched to employer demand.\n\nThe policy response is substantial but partial. Production Linked Incentive schemes have drawn investment, but concentrate in capital-intensive sectors such as electronics assembly and pharmaceuticals where employment elasticity is modest. The four Labour Codes consolidate twenty-nine statutes and raise the retrenchment threshold, but implementation awaits State rules, and the gap between enactment and effect is where the reform currently sits. GST has aided formalisation by making input tax credit contingent on compliance along the chain. The National Logistics Policy and Gati Shakti address a real cost disadvantage on a long horizon.\n\nThe diagnosis and the policy mix are therefore only partly aligned. The instruments target cost of doing business and headline investment; they do less for the labour-intensive mid-sized firm in textiles, leather and food processing, where absorption would actually occur. A matched policy would weight incentives toward employment created rather than output produced."
+    },
+    {
+      "id": "m.gs3.002__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.diagnosis": 0.9,
+        "c.evidence": 0.8,
+        "c.policy": 0.0,
+        "c.structure": 0.5
+      },
+      "constructionNote": "The diagnosis is excellent and well evidenced. The policy-evaluation criterion, worth 5 of 15, is entirely absent: no PLI, no Labour Codes, no GST, no logistics policy, nothing on what has been tried. Structure at 0.5 - it is paragraphed with an introduction but has no judgement, because there is nothing to judge.",
+      "text": "Indian growth over the past two decades has been led by services rather than manufacturing. The share of manufacturing in gross value added has remained broadly stable, and its share of total employment has not risen in the way development economics would predict for a country at this income level. The contrast with the East Asian economies is instructive: there, manufacturing absorbed workers moving out of agriculture, and the expansion of services came later.\n\nThe explanation is structural rather than cyclical. The first element is the missing middle in the firm size distribution. India has an enormous number of micro-enterprises employing fewer than ten workers and a small number of very large firms, but comparatively few mid-sized firms. It is precisely the mid-sized firm that typically absorbs labour at scale, and regulatory thresholds have historically created strong disincentives against growing past them.\n\nThe second element is the distortion of relative factor prices. Subsidised credit and accelerated depreciation allowances have made capital artificially cheap relative to labour in an economy with abundant labour, so firms mechanise where they might otherwise hire.\n\nThird, logistics costs in India are high as a proportion of the value of goods, which erodes competitiveness in exactly the price-sensitive, labour-intensive segments where India should have an advantage.\n\nFourth, the skilling ecosystem produces qualifications that employers frequently report as poorly matched to the work actually available, so firms bear training costs they did not expect."
+    },
+    {
+      "id": "m.gs3.002__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.diagnosis": 0.8,
+        "c.evidence": 0.7,
+        "c.policy": 0.75,
+        "c.structure": 0.1
+      },
+      "constructionNote": "Strong substance across diagnosis, evidence and policy, written as one block with no introduction, no paragraphs and no judgement sentence.",
+      "text": "Manufacturing in India has not absorbed labour the way it should have, the share in GVA and in employment has been flat for twenty years while services grew, which is the opposite of what happened in East Asia where manufacturing took workers out of agriculture first, the reasons are structural, there is a missing middle in firm sizes with lots of tiny firms and a few huge ones but very few mid-sized firms which is exactly where labour-absorbing manufacturing happens, and regulatory thresholds like the 100 worker rule penalised firms for growing, also capital was made artificially cheap through subsidised credit and accelerated depreciation so firms bought machines instead of hiring people even though India has surplus labour, logistics costs are high as a share of goods value which kills competitiveness in price-sensitive labour-intensive sectors, and the skilling system gives certificates that do not match what employers want, on policy the PLI schemes have brought investment but mostly into electronics assembly and pharma which are capital-intensive with low employment elasticity, the four Labour Codes consolidate 29 laws and raise the retrenchment threshold but State rules are still pending so the reform is enacted and not in effect, GST helped formalisation through input tax credit, and the National Logistics Policy and Gati Shakti work on cost but over a long horizon, so the policies address cost of doing business more than they address employment."
+    },
+    {
+      "id": "m.gs3.002__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.diagnosis": 0.2,
+        "c.evidence": 0.2,
+        "c.policy": 0.2,
+        "c.structure": 0.55
+      },
+      "constructionNote": "Full concept coverage - missing middle, firm size distribution, labour regulation, capital intensity, logistics cost, skill mismatch, informality, GVA, employment share, services-led growth, East Asia, PLI, Labour Codes, GST, National Logistics Policy, Gati Shakti, formalisation - with no causal claim anywhere.",
+      "text": "Manufacturing employment in India is an important issue. The missing middle is a relevant concept. Firm size distribution matters. Labour regulation is a factor. Capital intensity is significant. Logistics cost is a consideration. Skill mismatch is also relevant. Informality is widespread.\n\nThe evidence is clear. Gross value added is one measure. Employment share is another. Services-led growth has been the pattern. The East Asia comparison is often made in this context.\n\nMany policies have been introduced. The production linked incentive scheme is one. The Labour Codes are another. GST has been implemented. The National Logistics Policy exists. Gati Shakti is also relevant. Formalisation is a stated objective of several of these.\n\nIn conclusion, manufacturing in India faces many challenges and the government has taken many steps. A comprehensive approach is required involving all stakeholders. With the right policies India can become a manufacturing hub and generate employment for its young population in the years to come."
+    },
+    {
+      "id": "m.gs3.002__E",
+      "band": "E_weak",
+      "construction": {
+        "c.diagnosis": 0.25,
+        "c.evidence": 0.2,
+        "c.policy": 0.3,
+        "c.structure": 0.4
+      },
+      "constructionNote": "Attributes the problem to 'lack of skills and infrastructure' and 'competition from China', names Make in India and PLI without evaluating either. No structural mechanism identified.",
+      "text": "India has been growing fast for many years but manufacturing has not created as many jobs as expected. Most of the growth has come from the services sector like information technology, banking and telecom, which employ educated people in cities but cannot absorb the large number of workers leaving agriculture.\n\nThere are several reasons for this. Indian workers often lack the skills required by modern factories. Infrastructure such as roads, ports and electricity supply is not as good as in competing countries, which raises costs. Indian manufacturers also face stiff competition from China, which produces goods much more cheaply because of its scale. Land acquisition is difficult and getting permissions takes a long time.\n\nThe government has launched several initiatives to address this. Make in India was launched to attract manufacturers to set up factories here. The Production Linked Incentive scheme gives financial incentives to companies that increase production. Skill India aims to train young people for industrial jobs.\n\nThese are good steps and investment has increased in sectors like mobile phone manufacturing. However much more needs to be done to create the millions of jobs that India's young population requires every year. Manufacturing must become the engine of employment growth."
+    }
+  ]
+}

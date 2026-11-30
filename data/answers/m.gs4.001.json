@@ -1,0 +1,65 @@
+{
+  "questionId": "m.gs4.001",
+  "answers": [
+    {
+      "id": "m.gs4.001__A",
+      "band": "A_strong",
+      "construction": {
+        "c.stakeholders": 0.95,
+        "c.dilemma": 0.9,
+        "c.action": 0.9,
+        "c.values": 0.85
+      },
+      "constructionNote": "All four stakeholder groups with their legitimate interests, four dilemmas framed ethically rather than administratively, a sequenced lawful course of action with the FRA and gram sabha route named, and values connected to specific actions rather than listed.",
+      "text": "Stakeholders: the 400 tribal families, whose forest rights are statutory and unsettled; the State government, answerable for project delivery and fiscal exposure; the contractor, holding an enforceable penalty clause; the NGO and the media, performing a legitimate watchdog function; and the wider public, who have an interest both in the infrastructure and in the State obeying its own law.\n\nFour ethical issues arise. First, legality against expediency: possession before settlement of Forest Rights Act claims would be unlawful, and a contractual penalty cannot convert an illegality into a permissible option. Second, a utilitarian calculus favouring the many against the rights of a historically disadvantaged few - rights that exist precisely because that calculus has failed these communities before. Third, the tension between loyalty to political direction and the oath to uphold the Constitution. Fourth, transparency: burying the NGO's representation would be convenient and indefensible.\n\nMy course of action would be sequenced. I would direct the Sub-Divisional Level Committee to expedite verification of pending individual and community claims against a defined timeline, and convene the gram sabhas whose consent the law requires. I would record in writing to the State government that possession cannot lawfully precede settlement, quantify a realistic timeline, and recommend renegotiating the penalty exposure with the contractor - offering a route rather than only an objection. I would meet the families and the NGO personally and brief the media factually.\n\nThis costs time and some political capital. It protects the one thing an administrator cannot rebuild: the State's credibility with its weakest citizens."
+    },
+    {
+      "id": "m.gs4.001__B",
+      "band": "B_missing_criterion",
+      "construction": {
+        "c.stakeholders": 0.9,
+        "c.dilemma": 0.85,
+        "c.action": 0.05,
+        "c.values": 0.6
+      },
+      "constructionNote": "Identifies the stakeholders and articulates the dilemmas well, then fails entirely on the criterion carrying the most marks: it never states what the officer would actually do. It gestures at 'balancing' without naming a single step, statute or sequence. This is the single commonest real failure in GS4 case-study answers.",
+      "text": "This case involves several stakeholders whose interests must be considered. The 400 tribal families face displacement and their rights under the Forest Rights Act remain unsettled. The State government is under pressure to deliver the project and faces a financial penalty. The contractor has a legitimate contractual expectation. The NGO is exercising its right to represent affected citizens, and the media is performing its role of scrutiny. The general public has an interest in the infrastructure being built.\n\nThe ethical issues here are serious. There is a clear conflict between legality and expediency: the law requires that forest rights be settled before possession, while the penalty clause creates pressure to act quickly. There is also a deeper conflict between a utilitarian view that the greater number benefits from the project, and a rights-based view that a vulnerable minority cannot simply be overridden because they are few. A third tension is between obedience to political direction and the officer's constitutional duty. Finally, there is the question of transparency, since the representation and the media reporting cannot simply be ignored.\n\nAs a civil servant I would need to balance all these competing considerations carefully. The situation requires a nuanced approach that takes into account the legitimate concerns of every party. Both development and rights are important, and the administrator must find an appropriate middle path that respects the law while also recognising practical realities and the genuine pressures the State government is under. Such dilemmas test the character of an officer."
+    },
+    {
+      "id": "m.gs4.001__C",
+      "band": "C_unstructured",
+      "construction": {
+        "c.stakeholders": 0.7,
+        "c.dilemma": 0.7,
+        "c.action": 0.75,
+        "c.values": 0.7
+      },
+      "constructionNote": "Substance across all four criteria is present and the action is concrete, but it arrives as an unsorted stream - stakeholders, actions and values interleaved, no sections, no conclusion. GS4 has no separate structure criterion, so the penalty shows up as reduced coverage on each substantive criterion where the disorganisation obscures the point.",
+      "text": "The first thing is the 400 tribal families who will lose their land and their FRA claims are not settled yet which is the whole problem, I would tell the SDLC to finish the verification fast and also call the gram sabhas because their consent is needed under the law, the State government wants possession immediately because of the penalty clause with the contractor but a penalty clause does not make an illegal act legal, the NGO has filed a representation and the media is reporting so I would meet the NGO and the families myself rather than let rumours spread and I would brief the media with facts, there is a dilemma between the utilitarian benefit of infrastructure for many people and the rights of a small vulnerable community which is exactly why these rights were given in the first place, also I am under political pressure but my duty is to the Constitution not to a particular instruction, I would put my advice to the State in writing that possession cannot come before settlement and also suggest they renegotiate the timeline with the contractor so that I am giving them a solution and not just saying no, empathy for weaker sections matters here and so does courage because this will annoy people above me, the rehabilitation entitlements should be published so everyone knows what they are getting, this will take time but losing the trust of these communities costs more in the long run than a penalty payment."
+    },
+    {
+      "id": "m.gs4.001__D",
+      "band": "D_keyword_stuffed",
+      "construction": {
+        "c.stakeholders": 0.25,
+        "c.dilemma": 0.2,
+        "c.action": 0.1,
+        "c.values": 0.2
+      },
+      "constructionNote": "Names every stakeholder, every value word and the Forest Rights Act, the gram sabha and rehabilitation - and commits to nothing. The 'course of action' is a sequence of verbs with no object: consult, consider, ensure, balance. A lexical scorer sees near-total concept coverage; an examiner sees an answer that has not decided anything.",
+      "text": "This case study involves multiple stakeholders including tribal families, the State government, the contractor, the NGO, the media and the public interest. Each of these stakeholders has legitimate concerns that must be considered by the administrator.\n\nThe ethical issues involved include the rule of law, utilitarian considerations, the rights of vulnerable groups, constitutional morality, conflict of interest and accountability. These are all important dimensions of the dilemma faced by the District Magistrate in this situation.\n\nAs District Magistrate I would adopt a balanced course of action. I would keep in mind the Forest Rights Act and the requirement of gram sabha consent. Due process must be followed and everything should be on the written record. Rehabilitation of the affected families is essential, and the provisions of the LARR Act are relevant. I would consult all stakeholders, consider every perspective, ensure that the law is respected and balance the competing interests appropriately.\n\nThroughout this process I would demonstrate empathy, objectivity, courage of conviction, integrity and compassion towards weaker sections. These are the core values of civil service and they must guide every decision an administrator takes. A civil servant must always uphold the highest standards of probity and public service.\n\nIn conclusion, this case requires a sensitive and balanced approach keeping in view the interests of all stakeholders and the constitutional values that govern public administration in India."
+    },
+    {
+      "id": "m.gs4.001__E",
+      "band": "E_weak",
+      "construction": {
+        "c.stakeholders": 0.35,
+        "c.dilemma": 0.25,
+        "c.action": 0.25,
+        "c.values": 0.3
+      },
+      "constructionNote": "A sincere but shallow answer. Spots that the tribals matter and that the law should be followed, proposes convincing people to move voluntarily and paying compensation, never mentions the FRA or gram sabha consent, treats the problem as persuasion rather than legality.",
+      "text": "In this case the main problem is that 400 tribal families will lose their homes because of the project. The government wants the land quickly but these people have been living there for a long time and they have rights over the forest.\n\nThe ethical issue is whether development should be given more importance or the rights of poor tribal people. Development is necessary for the country but it should not be done by harming the weakest sections of society. There is also pressure from the State government which creates difficulty for an honest officer.\n\nAs the District Magistrate I would first try to convince the tribal families to accept the project. I would explain to them that the project will bring development and employment to the region. I would also make sure they get proper compensation for their land so that they do not suffer financially. If they still do not agree then I would inform the State government about the situation and ask for more time.\n\nI would also talk to the NGO and tell them that the administration is doing its best. The media should be given correct information so that there is no misunderstanding.\n\nAn officer should always be sympathetic towards poor people and at the same time should follow the orders of the government. Being fair to everyone is the most important quality in such situations."
+    }
+  ]
+}

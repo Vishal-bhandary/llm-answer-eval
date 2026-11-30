@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: harness
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # The corpus is only meaningful if every answer declares a complete
+      # construction spec and the bands actually separate on gold.
+      - name: Validate the corpus
+        run: python corpus.py
+
+      # Pins the Python lexical scorer to the production TypeScript one. This
+      # is the test that caught Python's banker's rounding silently changing
+      # 12 of 145 criterion scores.
+      - name: Lexical scorer parity with the product
+        run: python tests/test_parity.py
+
+      # Re-derives every committed result from the committed scores.
+      - name: Results reproduce
+        run: |
+          python analyse.py
+          cd ..
+          if ! git diff --quiet -- results/; then
+            echo "::error::Committed results are stale. Run python harness/analyse.py and commit."
+            git diff --stat -- results/
+            exit 1
+          fi
+
+      # The API harness is never called in CI (no key, and it costs money), but
+      # it must at least assemble valid requests.
+      - name: API harness assembles requests
+        run: python score_api.py --prompt v3 --dry-run --limit 1 > /dev/null
