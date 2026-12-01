@@ -1,10 +1,23 @@
 name: CI
 
+# This publishes a branch rather than using actions/deploy-pages — see the note
+# in ai-exam-mentor's workflow for why.
+#
+# One-time repository setting: Settings -> Pages -> Build and deployment ->
+# Source -> "Deploy from a branch" -> branch `gh-pages`, folder `/ (root)`.
+
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: true
 
 jobs:
   verify:
@@ -43,7 +56,35 @@ jobs:
             exit 1
           fi
 
+      # The page renders from the same compute() as results/. If it is stale,
+      # the published figures and the committed markdown disagree, which is
+      # the one failure mode that would make the page untrustworthy.
+      - name: Page is up to date
+        run: |
+          python build_page.py
+          cd ..
+          if ! git diff --quiet -- page/; then
+            echo "::error::page/index.html is stale. Run python harness/build_page.py and commit."
+            git diff --stat -- page/
+            exit 1
+          fi
+
       # The API harness is never called in CI (no key, and it costs money), but
       # it must at least assemble valid requests.
       - name: API harness assembles requests
         run: python score_api.py --prompt v3 --dry-run --limit 1 > /dev/null
+
+      - name: Publish to gh-pages
+        if: github.ref == 'refs/heads/main'
+        working-directory: .
+        run: |
+          touch page/.nojekyll
+          cd page
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publish built page from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" gh-pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

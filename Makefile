@@ -1,6 +1,6 @@
-.PHONY: all validate parity analyse check api-dry
+.PHONY: all validate parity analyse page check api-dry
 
-all: validate parity analyse
+all: validate parity analyse page
 
 ## Structural validation of the construction specs and band separation.
 validate:
@@ -14,8 +14,12 @@ parity:
 analyse:
 	cd harness && python3 analyse.py
 
+## Rebuild the static results page from the same derivation as results/.
+page:
+	cd harness && python3 build_page.py
+
 ## What CI runs.
-check: validate parity analyse
+check: validate parity analyse page
 
 ## Show what a real API run would send, without sending it.
 api-dry:

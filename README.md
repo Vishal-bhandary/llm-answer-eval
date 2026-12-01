@@ -9,6 +9,11 @@ construction rather than rated. Built for the
 flagship feature is rubric-based answer evaluation and whose central risk is
 that the evaluation is wrong in a way nobody notices.
 
+**[Read the results →](https://vishal-bhandary.github.io/llm-answer-eval/)**
+Charts, every figure, and what follows for the product.
+
+![The results page](docs/screenshots/page-top.png)
+
 **→ [Findings](docs/findings.md) · [Methodology](docs/methodology.md) ·
 [Failure taxonomy](docs/failure-taxonomy.md)**
 

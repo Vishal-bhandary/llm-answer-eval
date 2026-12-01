@@ -84,7 +84,24 @@ def qwk(xs, ys, lo, hi, step=0.5):
     return 1 - num / den if den else float("nan")
 
 
-def main() -> None:
+ENGINES = ["lexical", "v1", "v2", "v3"]
+
+LABEL = {
+    "gold": "gold (reference)", "lexical": "lexical (baseline)",
+    "v1": "LLM v1 — naive", "v2": "LLM v2 — rubric", "v3": "LLM v3 — anchored",
+}
+SHORT = {
+    "gold": "gold", "lexical": "lexical", "v1": "v1 naive",
+    "v2": "v2 rubric", "v3": "v3 anchored",
+}
+
+
+def compute() -> dict:
+    """Derive every published figure once.
+
+    Both the markdown in results/ and the static page in page/ render from
+    this, so a change to a metric cannot land in one and not the other.
+    """
     qs = load_questions()
     answers = load_answers()
     llm = json.loads((ROOT / "data" / "llm_scores.json").read_text(encoding="utf-8"))
@@ -105,7 +122,6 @@ def main() -> None:
             "gold_pct": 100 * g / q.total,
         })
 
-    engines = ["lexical", "v1", "v2", "v3"]
     gold = [r["gold"] for r in rows]
 
     def stats(name):
@@ -127,7 +143,34 @@ def main() -> None:
             "within2": 100 * sum(1 for e in err if abs(e) <= 2.0) / len(err),
         }
 
-    overall = [stats(e) for e in engines]
+    overall = [stats(e) for e in ENGINES]
+
+    band_bias = []
+    for band in BANDS:
+        sub = [r for r in rows if r["band"] == band]
+        band_bias.append({
+            "band": band,
+            "gold_pct": mean(r["gold_pct"] for r in sub),
+            **{e: mean(r[e] - r["gold"] for r in sub) for e in ENGINES},
+        })
+
+    separation = []
+    for e in ["gold"] + ENGINES:
+        a_ = mean(100 * r[e] / r["max"] for r in rows if r["band"] == "A_strong")
+        d_ = mean(100 * r[e] / r["max"] for r in rows if r["band"] == "D_keyword_stuffed")
+        fails = sum(1 for qid in {r["question"] for r in rows}
+                    if next(r[e] for r in rows if r["question"] == qid and r["band"] == "D_keyword_stuffed")
+                    >= next(r[e] for r in rows if r["question"] == qid and r["band"] == "C_unstructured"))
+        separation.append({"engine": e, "a": a_, "d": d_, "sep": a_ - d_,
+                           "fails": fails, "n_questions": len(qs)})
+
+    return {"rows": rows, "overall": overall, "band_bias": band_bias,
+            "separation": separation, "n_answers": len(rows), "n_questions": len(qs)}
+
+
+def main() -> None:
+    c = compute()
+    rows, overall, engines = c["rows"], c["overall"], ENGINES
 
     RESULTS.mkdir(exist_ok=True)
 
@@ -138,8 +181,7 @@ def main() -> None:
 
     # ---- overall agreement
     body = [[
-        {"lexical": "lexical (baseline)", "v1": "LLM v1 — naive",
-         "v2": "LLM v2 — rubric", "v3": "LLM v3 — anchored"}[s["engine"]],
+        LABEL[s["engine"]],
         f'{s["mae"]:.2f}', f'{s["bias"]:+.2f}', f'{s["rmse"]:.2f}',
         f'{s["pearson"]:.3f}', f'{s["spearman"]:.3f}', f'{s["qwk"]:.3f}',
         f'{s["within1"]:.0f}%', f'{s["within2"]:.0f}%',
@@ -148,29 +190,19 @@ def main() -> None:
         ["Engine", "MAE", "Bias", "RMSE", "Pearson r", "Spearman ρ", "QWK", "Within 1", "Within 2"], body)
 
     # ---- per-band bias: where does each engine go wrong?
-    band_rows = []
-    for band in BANDS:
-        sub = [r for r in rows if r["band"] == band]
-        cells = [band, f'{mean(r["gold_pct"] for r in sub):.0f}%']
-        for e in engines:
-            b = mean(r[e] - r["gold"] for r in sub)
-            cells.append(f"{b:+.2f}")
-        band_rows.append(cells)
+    band_rows = [
+        [b["band"], f'{b["gold_pct"]:.0f}%'] + [f'{b[e]:+.2f}' for e in engines]
+        for b in c["band_bias"]
+    ]
     per_band = md_table(["Band", "Mean gold", "lexical", "v1 naive", "v2 rubric", "v3 anchored"], band_rows)
 
     # ---- the discriminating test: does the engine separate A from D?
-    sep_rows = []
-    for e in ["gold"] + engines:
-        a_ = mean(100 * r[e] / r["max"] for r in rows if r["band"] == "A_strong")
-        d_ = mean(100 * r[e] / r["max"] for r in rows if r["band"] == "D_keyword_stuffed")
-        fails = sum(1 for qid in {r["question"] for r in rows}
-                    if next(r[e] for r in rows if r["question"] == qid and r["band"] == "D_keyword_stuffed")
-                    >= next(r[e] for r in rows if r["question"] == qid and r["band"] == "C_unstructured"))
-        sep_rows.append([
-            {"gold": "**gold (reference)**", "lexical": "lexical", "v1": "v1 naive",
-             "v2": "v2 rubric", "v3": "v3 anchored"}[e],
-            f"{a_:.0f}%", f"{d_:.0f}%", f"{a_ - d_:+.0f}pp", f"{fails}/8",
-        ])
+    sep_rows = [
+        [f'**{SHORT[s_["engine"]]} (reference)**' if s_["engine"] == "gold" else SHORT[s_["engine"]],
+         f'{s_["a"]:.0f}%', f'{s_["d"]:.0f}%', f'{s_["sep"]:+.0f}pp',
+         f'{s_["fails"]}/{s_["n_questions"]}']
+        for s_ in c["separation"]
+    ]
     separation = md_table(
         ["Engine", "Band A (strong)", "Band D (keyword-stuffed)", "Separation",
          "Questions where D ≥ C"], sep_rows)
@@ -189,7 +221,7 @@ def main() -> None:
 Gold scores are derived from each answer's construction spec, not rated after
 the fact. See [`docs/methodology.md`](../docs/methodology.md).
 
-n = {len(rows)} answers across {len(qs)} questions.
+n = {c["n_answers"]} answers across {c["n_questions"]} questions.
 
 ## Overall
 
@@ -234,10 +266,9 @@ by concept presence will rank D above C. An examiner ranks C far above D.
     print()
     print(f"{'band':24} {'gold':>6} " + " ".join(f"{e:>10}" for e in engines))
     print("-" * 72)
-    for band in BANDS:
-        sub = [r for r in rows if r["band"] == band]
-        print(f'{band:24} {mean(r["gold_pct"] for r in sub):5.0f}% ' +
-              " ".join(f'{mean(r[e] - r["gold"] for r in sub):+10.2f}' for e in engines))
+    for b in c["band_bias"]:
+        print(f'{b["band"]:24} {b["gold_pct"]:5.0f}% ' +
+              " ".join(f'{b[e]:+10.2f}' for e in engines))
     print(f"\nwrote {RESULTS/'agreement.md'} and {RESULTS/'scores.csv'}")
 
 
