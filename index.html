@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can an LLM mark a Mains answer?</title>
+<meta name="description" content="How far a language model can be trusted to mark a UPSC Mains answer, measured across four scoring engines on 40 constructed answers.">
+<meta name="theme-color" content="#f6f5fd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121122" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237d5cff'/%3E%3Cstop offset='1' stop-color='%235b34e0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M7.5 22.5 13 9.5h2.2l5.5 13h-2.9l-1.2-3h-5l-1.2 3zm5-5.4h3.4l-1.7-4.3zM22.8 22.5V9.5h2.7v13z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f6f5fd; --surface:#fff; --surface-sunk:#f4f3fb;
+  --ink:#1c1b33; --ink-2:#45436a; --ink-3:#6e6c92; --ink-4:#9b99b8;
+  --line:#ecebf6; --line-2:#dedcee;
+  --primary:#6c4bf4; --primary-soft:#efebff; --primary-soft2:#f6f3ff;
+  --green:#10956b; --green-soft:#e3f6ef;
+  --amber:#c07d12; --amber-soft:#fdf1dd;
+  --rose:#d9435e; --rose-soft:#fdeaed;
+  --blue:#2f6fed; --blue-soft:#e8f0ff;
+  --r:12px; --r-lg:16px; --pill:999px;
+  --sh-1:0 1px 2px rgba(28,27,51,.04);
+  --sh-2:0 2px 8px rgba(28,27,51,.05),0 1px 2px rgba(28,27,51,.04);
+  --sans:'Plus Jakarta Sans',ui-sans-serif,-apple-system,'Segoe UI',sans-serif;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#121122; --surface:#1b1a2e; --surface-sunk:#17162a;
+  --ink:#f0eff8; --ink-2:#c5c3dd; --ink-3:#9d9bbd; --ink-4:#767492;
+  --line:#2b2944; --line-2:#383553;
+  --primary:#8f74ff; --primary-soft:#272246; --primary-soft2:#211d3c;
+  --green:#4fcfa2; --green-soft:#16302a;
+  --amber:#e2ae55; --amber-soft:#32281a;
+  --rose:#f3798f; --rose-soft:#331d27;
+  --blue:#7ea8ff; --blue-soft:#1b2440;
+  --sh-1:0 1px 2px rgba(0,0,0,.3);
+  --sh-2:0 2px 8px rgba(0,0,0,.28);
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.22}
+h1{font-size:clamp(1.6rem,1.15rem+1.7vw,2.1rem)}
+h2{font-size:1.2rem}
+h3{font-size:1rem}
+p{margin:0 0 .8em}p:last-child{margin-bottom:0}
+a{color:var(--primary);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+code{font-family:var(--mono);font-size:.88em;background:var(--surface-sunk);
+  padding:1px 5px;border-radius:5px}
+strong{font-weight:700;color:var(--ink)}
+
+.sheet{max-width:960px;margin:0 auto;padding:30px 22px 80px}
+
+.masthead{background:linear-gradient(135deg,#6c4bf4 0%,#8a63ff 55%,#a885ff 100%);
+  color:#fff;border-radius:var(--r-lg);padding:30px 32px;
+  box-shadow:0 10px 30px -14px rgba(108,75,244,.55)}
+.masthead h1{color:#fff}
+.masthead p{color:rgba(255,255,255,.88);margin-top:10px;max-width:66ch;font-size:14px}
+.masthead a{color:#fff;text-decoration:underline;
+  text-decoration-color:rgba(255,255,255,.55);text-underline-offset:3px}
+.masthead code{background:rgba(255,255,255,.2);color:#fff}
+.masthead strong{color:#fff}
+
+.section{margin-top:26px;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r-lg);padding:22px 24px;box-shadow:var(--sh-2)}
+.section-bare{background:none;border:0;box-shadow:none;padding:0}
+.section-head{margin-bottom:12px}
+.kicker{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--primary);margin-bottom:5px}
+.lede{font-size:15px;line-height:1.7;color:var(--ink-2);max-width:68ch}
+.note{font-size:13px;color:var(--ink-4);margin-top:14px;max-width:70ch;line-height:1.62}
+
+.caveat{background:var(--amber-soft);border-left:3px solid var(--amber);
+  border-radius:var(--r);padding:14px 16px;margin-top:20px;
+  font-size:13.5px;line-height:1.62;color:var(--ink-2)}
+.caveat-top{margin-top:22px;box-shadow:var(--sh-1)}
+.finding{background:var(--primary-soft2);border-left:3px solid var(--primary);
+  border-radius:var(--r);padding:15px 17px;margin-top:18px;
+  font-size:14px;line-height:1.65;color:var(--ink-2)}
+
+.vitals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:4px}
+.vital{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:15px 16px;box-shadow:var(--sh-1)}
+.vital-n{font-size:1.5rem;font-weight:800;letter-spacing:-.035em;
+  font-variant-numeric:tabular-nums lining-nums;line-height:1.1}
+.vital-l{font-size:12px;color:var(--ink-4);margin-top:2px;font-weight:600}
+
+.tw{overflow-x:auto;margin-top:16px;-webkit-overflow-scrolling:touch}
+.tw:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:6px}
+table{width:100%;border-collapse:collapse;font-size:13px;
+  font-variant-numeric:tabular-nums lining-nums}
+th{text-align:left;font-weight:700;color:var(--ink-4);font-size:11.5px;
+  letter-spacing:.04em;text-transform:uppercase;
+  padding:0 12px 9px 0;border-bottom:1px solid var(--line-2);white-space:nowrap}
+th.cased{text-transform:none;font-size:12px;letter-spacing:0}
+td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);color:var(--ink-2);
+  white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.best{color:var(--green);font-weight:700}
+td.bad{color:var(--rose);font-weight:700}
+td.name{color:var(--ink);font-weight:600}
+tr.ref td{background:var(--primary-soft2);color:var(--ink);font-weight:600}
+
+.chart{width:100%;height:auto;margin-top:8px;overflow:visible;display:block}
+.chart .lbl{font-size:12.5px;fill:var(--ink);font-weight:600}
+.chart .val{font-size:11.5px;fill:var(--ink-4)}
+.chart .sub{font-size:11px;fill:var(--ink-4)}
+.chart .drop{font-size:11.5px;fill:var(--rose);font-weight:700}
+.chart .axis{font-size:10.5px;fill:var(--ink-4)}
+.chart .grid{stroke:var(--line)}
+.chart .zero{stroke:var(--line-2);stroke-dasharray:3 3}
+
+.rules{display:grid;gap:10px;margin-top:16px}
+.rule{display:flex;gap:13px;align-items:flex-start;background:var(--surface-sunk);
+  border-radius:var(--r);padding:13px 15px}
+.rule-n{width:26px;height:26px;border-radius:8px;flex:none;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-size:12px;font-weight:800}
+.rule-t{font-size:13.5px;font-weight:700}
+.rule-d{font-size:12.5px;color:var(--ink-3);margin-top:3px;line-height:1.55}
+
+ol.plain{margin:14px 0 0;padding-left:20px}
+ol.plain li{font-size:13.5px;line-height:1.65;color:var(--ink-2);margin-bottom:8px}
+ol.plain li:last-child{margin-bottom:0}
+
+.colophon{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-4);text-align:center}
+
+@media(max-width:760px){
+  .sheet{padding:0 14px 48px}
+  .masthead{border-radius:0;margin:0 -14px;padding:26px 18px}
+  .section{padding:18px 16px}
+  .vitals{grid-template-columns:repeat(2,minmax(0,1fr))}
+  table{font-size:12px}
+}
+</style></head><body>
+<div class="sheet">
+
+<header class="masthead">
+  <h1>An LLM with a bad prompt marks worse than 200 lines of string matching</h1>
+  <p>How far a language model can be trusted to mark a UPSC Mains answer, measured on
+  40 answers across 8 questions and four scoring engines.
+  Built for <a href="https://github.com/Vishal-bhandary/ai-exam-mentor">Mentor</a>, which
+  ships the deterministic scorer this study says to ship. Every figure here is computed by
+  <a href="https://github.com/Vishal-bhandary/llm-answer-eval/blob/main/harness/analyse.py"><code>harness/analyse.py</code></a> and written
+  into the page by a script.</p>
+</header>
+
+<div class="caveat caveat-top"><strong>Read this before quoting a number.</strong> The reference
+scores are <em>derived from each answer&rsquo;s construction spec</em>, not rated after the fact —
+which sidesteps the single-rater objection but is not the same as agreeing with a real examiner.
+The same model wrote the answers it then marked, and the scores were produced in-session rather
+than through the API.
+<a href="https://github.com/Vishal-bhandary/llm-answer-eval/blob/main/docs/methodology.md">The methodology, including what that confounds</a>.</div>
+
+<section class="section section-bare">
+  <div class="vitals">
+    <div class="vital"><div class="vital-n">40</div><div class="vital-l">Answers scored</div></div>
+    <div class="vital"><div class="vital-n">8</div><div class="vital-l">Mains questions</div></div>
+    <div class="vital"><div class="vital-n">2.54</div><div class="vital-l">Naive-prompt MAE, in marks</div></div>
+    <div class="vital"><div class="vital-n">77%</div><div class="vital-l">MAE removed by the prompt alone</div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">The headline</div>
+    <h2>The model was never the variable. The prompt was.</h2>
+  </div>
+  <p class="lede">Same model, same answers, same rubric. Mean absolute error falls from
+  2.54 marks to 0.59 — a 77% reduction bought entirely by what
+  the prompt makes salient.</p>
+  <svg viewBox="0 0 760 226" class="chart" role="img" aria-label="Mean absolute error by engine, against the lexical baseline"><line x1="589.1" y1="6" x2="589.1" y2="200" class="zero"/><text x="589.1" y="216" class="axis" text-anchor="middle">lexical baseline</text><text x="0" y="32" class="lbl">lexical (baseline)</text><rect x="170" y="17" width="419.1" height="22" rx="5" fill="var(--ink-4)" opacity="0.88"/><text x="599.1" y="33" class="val">2.26 marks</text><text x="0" y="78" class="lbl">LLM v1 — naive</text><rect x="170" y="63" width="470.0" height="22" rx="5" fill="var(--rose)" opacity="0.88"/><text x="650.0" y="79" class="val">2.54 marks</text><text x="0" y="124" class="lbl">LLM v2 — rubric</text><rect x="170" y="109" width="150.5" height="22" rx="5" fill="var(--amber)" opacity="0.88"/><text x="330.5" y="125" class="val">0.81 marks</text><text x="0" y="170" class="lbl">LLM v3 — anchored</text><rect x="170" y="155" width="108.8" height="22" rx="5" fill="var(--green)" opacity="0.88"/><text x="288.8" y="171" class="val">0.59 marks</text></svg>
+  <div class="finding"><strong>The naive prompt is worse than the string matcher it would
+  replace</strong>, and more expensive. MAE 2.54 against 2.26, and it
+  lands within one mark of the reference on 25% of answers against the lexical
+  scorer&rsquo;s 45%. Its correlation is marginally <em>better</em>
+  (0.612 vs 0.602), which is the trap: a scorer can rank answers
+  acceptably while being unusable as a mark.</div>
+  <div class="tw" role="region" tabindex="0" aria-label="Data table"><table style="min-width:660px"><thead><tr><th>Engine</th><th>MAE</th><th>Bias</th><th>RMSE</th><th class="cased">Pearson r</th><th class="cased">Spearman ρ</th><th>QWK</th><th>Within 1</th><th>Within 2</th></tr></thead><tbody><tr><td class="name">lexical (baseline)</td><td>2.26</td><td>+1.09</td><td>3.30</td><td>0.602</td><td>0.542</td><td>0.447</td><td>45%</td><td>68%</td></tr><tr><td class="name">LLM v1 — naive</td><td class="bad">2.54</td><td>+1.21</td><td>3.14</td><td>0.612</td><td>0.587</td><td>0.462</td><td>25%</td><td>55%</td></tr><tr><td class="name">LLM v2 — rubric</td><td>0.81</td><td>+0.56</td><td>1.40</td><td>0.937</td><td>0.910</td><td>0.899</td><td>80%</td><td>88%</td></tr><tr><td class="name">LLM v3 — anchored</td><td class="best">0.59</td><td>-0.56</td><td>0.79</td><td>0.994</td><td>0.992</td><td>0.971</td><td>88%</td><td>100%</td></tr></tbody></table></div>
+  <p class="note">Bias is the mean <strong>signed</strong> error. MAE and bias together separate
+  an engine that is noisy from one that is simply lenient — they need different fixes. QWK is
+  quadratic-weighted kappa over half-mark bands, the standard metric in the automated-essay-scoring
+  literature, which corrects for the agreement you would get by chance.</p>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">Finding 1</div>
+    <h2>Every engine but one is fooled by keyword stuffing</h2>
+  </div>
+  <p class="lede">Band D answers name every concept the rubric expects and argue nothing —
+  sentences of the form <em>&ldquo;The Finance Commission is relevant here, and so is
+  Article 280.&rdquo;</em> They are worth 24% of the marks.</p>
+  <svg viewBox="0 0 760 522" class="chart" role="img" aria-label="Mean signed error in marks by answer band and engine"><line x1="435.0" y1="30" x2="435.0" y2="498" class="zero"/><rect x="0.0" y="4" width="10" height="10" rx="2.5" fill="var(--ink-4)" opacity="0.9"/><text x="15.0" y="13" class="sub">lexical</text><rect x="61.2" y="4" width="10" height="10" rx="2.5" fill="var(--rose)" opacity="0.9"/><text x="76.2" y="13" class="sub">v1 naive</text><rect x="128.0" y="4" width="10" height="10" rx="2.5" fill="var(--amber)" opacity="0.9"/><text x="143.0" y="13" class="sub">v2 rubric</text><rect x="200.4" y="4" width="10" height="10" rx="2.5" fill="var(--green)" opacity="0.9"/><text x="215.4" y="13" class="sub">v3 anchored</text><text x="0" y="54" class="lbl">A — strong</text><text x="0" y="72" class="sub">gold 89%</text><rect x="408.5" y="42" width="26.5" height="13" rx="3" fill="var(--ink-4)" opacity="0.9"><title>lexical: -0.75 marks</title></rect><text x="400.5" y="53" class="val" text-anchor="end">-0.75</text><rect x="428.4" y="59" width="6.6" height="13" rx="3" fill="var(--rose)" opacity="0.9"><title>v1 naive: -0.19 marks</title></rect><text x="420.4" y="70" class="val" text-anchor="end">-0.19</text><rect x="426.2" y="76" width="8.8" height="13" rx="3" fill="var(--amber)" opacity="0.9"><title>v2 rubric: -0.25 marks</title></rect><text x="418.2" y="87" class="val" text-anchor="end">-0.25</text><rect x="426.2" y="93" width="8.8" height="13" rx="3" fill="var(--green)" opacity="0.9"><title>v3 anchored: -0.25 marks</title></rect><text x="418.2" y="104" class="val" text-anchor="end">-0.25</text><text x="0" y="140" class="lbl">B — missing a criterion</text><text x="0" y="158" class="sub">gold 61%</text><rect x="435.0" y="128" width="1.5" height="13" rx="3" fill="var(--ink-4)" opacity="0.9"><title>lexical: +0.00 marks</title></rect><text x="443.0" y="139" class="val" text-anchor="start">+0.00</text><rect x="435.0" y="145" width="72.8" height="13" rx="3" fill="var(--rose)" opacity="0.9"><title>v1 naive: +2.06 marks</title></rect><text x="515.8" y="156" class="val" text-anchor="start">+2.06</text><rect x="435.0" y="162" width="11.0" height="13" rx="3" fill="var(--amber)" opacity="0.9"><title>v2 rubric: +0.31 marks</title></rect><text x="454.0" y="173" class="val" text-anchor="start">+0.31</text><rect x="428.4" y="179" width="6.6" height="13" rx="3" fill="var(--green)" opacity="0.9"><title>v3 anchored: -0.19 marks</title></rect><text x="420.4" y="190" class="val" text-anchor="end">-0.19</text><text x="0" y="226" class="lbl">C — unstructured</text><text x="0" y="244" class="sub">gold 70%</text><rect x="435.0" y="214" width="13.2" height="13" rx="3" fill="var(--ink-4)" opacity="0.9"><title>lexical: +0.38 marks</title></rect><text x="456.2" y="225" class="val" text-anchor="start">+0.38</text><rect x="326.9" y="231" width="108.1" height="13" rx="3" fill="var(--rose)" opacity="0.9"><title>v1 naive: -3.06 marks</title></rect><text x="318.9" y="242" class="val" text-anchor="end">-3.06</text><rect x="426.2" y="248" width="8.8" height="13" rx="3" fill="var(--amber)" opacity="0.9"><title>v2 rubric: -0.25 marks</title></rect><text x="418.2" y="259" class="val" text-anchor="end">-0.25</text><rect x="424.0" y="265" width="11.0" height="13" rx="3" fill="var(--green)" opacity="0.9"><title>v3 anchored: -0.31 marks</title></rect><text x="416.0" y="276" class="val" text-anchor="end">-0.31</text><text x="0" y="312" class="lbl">D — keyword-stuffed</text><text x="0" y="330" class="sub">gold 24%</text><rect x="435.0" y="300" width="236.1" height="13" rx="3" fill="var(--ink-4)" opacity="0.9"><title>lexical: +6.69 marks</title></rect><text x="679.1" y="311" class="val" text-anchor="start">+6.69</text><rect x="435.0" y="317" width="192.0" height="13" rx="3" fill="var(--rose)" opacity="0.9"><title>v1 naive: +5.44 marks</title></rect><text x="635.0" y="328" class="val" text-anchor="start">+5.44</text><rect x="435.0" y="334" width="99.3" height="13" rx="3" fill="var(--amber)" opacity="0.9"><title>v2 rubric: +2.81 marks</title></rect><text x="542.3" y="345" class="val" text-anchor="start">+2.81</text><rect x="393.1" y="351" width="41.9" height="13" rx="3" fill="var(--green)" opacity="0.9"><title>v3 anchored: -1.19 marks</title></rect><text x="385.1" y="362" class="val" text-anchor="end">-1.19</text><text x="0" y="398" class="lbl">E — weak</text><text x="0" y="416" class="sub">gold 28%</text><rect x="404.1" y="386" width="30.9" height="13" rx="3" fill="var(--ink-4)" opacity="0.9"><title>lexical: -0.88 marks</title></rect><text x="396.1" y="397" class="val" text-anchor="end">-0.88</text><rect x="435.0" y="403" width="64.0" height="13" rx="3" fill="var(--rose)" opacity="0.9"><title>v1 naive: +1.81 marks</title></rect><text x="507.0" y="414" class="val" text-anchor="start">+1.81</text><rect x="435.0" y="420" width="6.6" height="13" rx="3" fill="var(--amber)" opacity="0.9"><title>v2 rubric: +0.19 marks</title></rect><text x="449.6" y="431" class="val" text-anchor="start">+0.19</text><rect x="404.1" y="437" width="30.9" height="13" rx="3" fill="var(--green)" opacity="0.9"><title>v3 anchored: -0.88 marks</title></rect><text x="396.1" y="448" class="val" text-anchor="end">-0.88</text><text x="425.0" y="514" class="axis" text-anchor="end">too harsh ←</text><text x="445.0" y="514" class="axis">→ too generous</text></svg>
+  <div class="finding">The lexical scorer awards band D
+  <strong>+6.69 marks more than they are worth</strong> — on a 15-mark question,
+  over 44 percentage points. The naive prompt is barely better at +5.44. Supplying
+  the rubric cuts it to +2.81, which is a real improvement and still a scorer that
+  hands a near-worthless answer 45% of the marks. Only the anchored prompt resolves it, at
+  -1.19 — slightly harsh.</div>
+  <p class="note"><strong>Why this is the finding that matters for a product.</strong> A learner
+  interacts with a scorer repeatedly and optimises against it. A scorer with this bias does not
+  merely mis-mark: it teaches candidates that listing terminology earns marks. In an exam where the
+  examiner rewards the opposite, that is worse than giving no feedback at all — the product would be
+  confidently training the failure mode it exists to fix.</p>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">Finding 1, continued</div>
+    <h2>The discriminating test</h2>
+  </div>
+  <p class="lede">Band C answers are substantively good and badly organised. Band D answers are
+  well-presented and empty. An examiner ranks C far above D; a scorer driven by concept presence
+  does the opposite. The bar below is the distance a scorer puts between the best answers and the
+  emptiest ones.</p>
+  <svg viewBox="0 0 760 348" class="chart" role="img" aria-label="Separation between strong and keyword-stuffed answers, by engine"><line x1="150.0" y1="28" x2="150.0" y2="322" class="grid"/><text x="150.0" y="340" class="axis" text-anchor="middle">0%</text><line x1="265.0" y1="28" x2="265.0" y2="322" class="grid"/><text x="265.0" y="340" class="axis" text-anchor="middle">25%</text><line x1="380.0" y1="28" x2="380.0" y2="322" class="grid"/><text x="380.0" y="340" class="axis" text-anchor="middle">50%</text><line x1="495.0" y1="28" x2="495.0" y2="322" class="grid"/><text x="495.0" y="340" class="axis" text-anchor="middle">75%</text><line x1="610.0" y1="28" x2="610.0" y2="322" class="grid"/><text x="610.0" y="340" class="axis" text-anchor="middle">100%</text><text x="0" y="56" class="lbl">gold</text><line x1="260.2" y1="52" x2="557.3" y2="52" stroke="var(--primary)" stroke-width="5" stroke-linecap="round" opacity="0.35"/><circle cx="260.2" cy="52" r="5.5" fill="var(--rose)"/><circle cx="557.3" cy="52" r="5.5" fill="var(--primary)"/><text x="758" y="56" class="val" text-anchor="end">+65pp</text><text x="0" y="108" class="lbl">lexical</text><line x1="501.7" y1="104" x2="529.5" y2="104" stroke="var(--ink-4)" stroke-width="5" stroke-linecap="round" opacity="0.35"/><circle cx="501.7" cy="104" r="5.5" fill="var(--rose)"/><circle cx="529.5" cy="104" r="5.5" fill="var(--ink-4)"/><text x="758" y="108" class="drop" text-anchor="end">+6pp</text><text x="0" y="160" class="lbl">v1 naive</text><line x1="449.0" y1="156" x2="552.5" y2="156" stroke="var(--rose)" stroke-width="5" stroke-linecap="round" opacity="0.35"/><circle cx="449.0" cy="156" r="5.5" fill="var(--rose)"/><circle cx="552.5" cy="156" r="5.5" fill="var(--rose)"/><text x="758" y="160" class="drop" text-anchor="end">+22pp</text><text x="0" y="212" class="lbl">v2 rubric</text><line x1="355.1" y1="208" x2="547.7" y2="208" stroke="var(--amber)" stroke-width="5" stroke-linecap="round" opacity="0.35"/><circle cx="355.1" cy="208" r="5.5" fill="var(--rose)"/><circle cx="547.7" cy="208" r="5.5" fill="var(--amber)"/><text x="758" y="212" class="val" text-anchor="end">+42pp</text><text x="0" y="264" class="lbl">v3 anchored</text><line x1="218.0" y1="260" x2="547.7" y2="260" stroke="var(--green)" stroke-width="5" stroke-linecap="round" opacity="0.35"/><circle cx="218.0" cy="260" r="5.5" fill="var(--rose)"/><circle cx="547.7" cy="260" r="5.5" fill="var(--green)"/><text x="758" y="264" class="val" text-anchor="end">+72pp</text><circle cx="154" cy="8" r="4.5" fill="var(--rose)"/><text x="164" y="12" class="sub">left dot = keyword-stuffed (band D) &#183; right dot = strong (band A) &#183; bar = the gap between them</text></svg>
+  <div class="finding"><strong>The naive prompt ranks the keyword-stuffed answer above the
+  substantively good one on every single question</strong>
+  (8/8). The lexical scorer does it on
+  4/8, and separates the best answers from
+  the emptiest by 6 percentage points — which is to say, not at all.</div>
+  <div class="tw" role="region" tabindex="0" aria-label="Data table"><table style="min-width:560px"><thead><tr><th>Engine</th><th>Band A — strong</th><th>Band D — stuffed</th><th>Separation</th><th>D ranked ≥ C on</th></tr></thead><tbody><tr><td class="name">gold</td><td>89%</td><td>24%</td><td>+65pp</td><td>0/8 questions</td></tr><tr><td class="name">lexical</td><td>82%</td><td>76%</td><td class="bad">+6pp</td><td class="bad">4/8 questions</td></tr><tr><td class="name">v1 naive</td><td>88%</td><td>65%</td><td class="bad">+22pp</td><td class="bad">8/8 questions</td></tr><tr><td class="name">v2 rubric</td><td>86%</td><td>45%</td><td>+42pp</td><td>0/8 questions</td></tr><tr><td class="name">v3 anchored</td><td>86%</td><td>15%</td><td>+72pp</td><td>0/8 questions</td></tr></tbody></table></div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">Finding 2</div>
+    <h2>The naive prompt scores presentation, not substance</h2>
+  </div>
+  <p class="lede">Its two other failures point in opposite directions. Band B — a fluent,
+  well-paragraphed answer missing an entire rubric criterion — is marked
+  <strong>+2.06 marks</strong>.
+  Band C — substantively excellent, delivered as an unparagraphed wall of text — is marked
+  <strong>-3.06 marks</strong>.</p>
+  <p class="note">That is a 5.1-mark swing between two answers of similar substance, driven entirely
+  by formatting. Without criteria to check against, the model has nothing to notice an absence
+  <em>with</em>: it reads confident prose and scores confident prose. Supplying the rubric collapses
+  both errors to under a third of a mark.</p>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">Finding 3</div>
+    <h2>Which prompt rule bought what</h2>
+  </div>
+  <p class="lede">v2 &rarr; v3 added four rules. Attributing the improvement:</p>
+  <div class="rules"><div class="rule"><div class="rule-n">1</div><div><div class="rule-t">Mentioning is not using</div><div class="rule-d">Band D error goes from +2.81 to −1.19 — the whole of the remaining keyword-stuffing problem. The single highest-value line in the prompt.</div></div></div><div class="rule"><div class="rule-n">2</div><div><div class="rule-t">Quote the answer</div><div class="rule-d">Band B from +0.31 to −0.19. Stops marks being awarded for what a competent candidate would have written rather than what this one did.</div></div></div><div class="rule"><div class="rule-n">3</div><div><div class="rule-t">The directive binds</div><div class="rule-d">Forces the descriptive-answer cap that a &ldquo;Critically examine&rdquo; rubric descriptor already implied but did not enforce.</div></div></div><div class="rule"><div class="rule-n">4</div><div><div class="rule-t">Band anchors</div><div class="rule-d">Removes central tendency. RMSE 1.40 &rarr; 0.79: the occasional large error disappears, which is the failure mode that destroys trust.</div></div></div></div>
+  <p class="note">Rule 1 does the heavy lifting — and it is the rule nobody writes without having
+  first seen a band D answer score 45%, which is the argument for building the corpus before
+  writing the prompt. The anchored prompt slightly over-corrects, at -0.56 overall
+  bias. For a product that is the right direction to err: a learner told their answer is weaker
+  than it is writes another one, whereas a learner told an empty answer is adequate stops
+  improving. But it is a real bias and it should be stated rather than rounded to
+  &ldquo;accurate&rdquo;.</p>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">What follows</div>
+    <h2>Five things this changes about the product</h2>
+  </div>
+  <ol class="plain">
+    <li><strong>Never ship the naive prompt</strong>, even as a fallback. It is worse than the
+    deterministic scorer it would replace, and more expensive.</li>
+    <li><strong>A rubric in the prompt is necessary and not sufficient.</strong> It fixes
+    presentation bias entirely and leaves half the keyword-stuffing problem.</li>
+    <li><strong>The anti-stuffing rule is the highest-value line in the prompt.</strong> One
+    paragraph, 4.0 marks of bias removed on the band that matters.</li>
+    <li><strong>Keep band D in the regression set forever.</strong> It is the case that silently
+    regresses when someone later shortens the system prompt to save tokens.</li>
+    <li><strong>Label the engine on every result.</strong> The gap between engines is
+    2.26 and 0.59 MAE. A learner who does not know which one marked them
+    cannot calibrate how much to trust it — which is why
+    <a href="https://vishal-bhandary.github.io/ai-exam-mentor/">Mentor</a> shows the engine badge
+    and caps its offline scorer at 85% of any content criterion.</li>
+  </ol>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">Limits</div>
+    <h2>What this does not show</h2>
+  </div>
+  <ol class="plain"><li><strong>Not inter-rater agreement with a human examiner.</strong> The reference is a construction, and the same model wrote the answers it then marked.</li><li><strong>Not reproduced through the API.</strong> The scores were produced in-session. <a href="https://github.com/Vishal-bhandary/llm-answer-eval/blob/main/harness/score_api.py"><code>score_api.py</code></a> runs the identical prompts against the real API with structured outputs; it has not been run against a key.</li><li><strong>No run-to-run variance.</strong> One pass per prompt. A product decision needs <code>--repeats N</code> and the spread.</li><li><strong>n = 40 on one exam.</strong> The effects here are large — a 6.7-mark bias is not a sampling artefact — but nothing subtle in this data is worth believing.</li></ol>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div class="kicker">The data</div>
+    <h2>Every answer, every engine</h2>
+  </div>
+  <p class="lede">All 40 answers with the reference score and all four engines.
+  Also available as <a href="https://github.com/Vishal-bhandary/llm-answer-eval/blob/main/results/scores.csv"><code>results/scores.csv</code></a>.</p>
+  <div class="tw" role="region" tabindex="0" aria-label="Data table"><table style="min-width:580px"><thead><tr><th>Answer</th><th>Band</th><th>Max</th><th>Gold</th><th>lexical</th><th>v1</th><th>v2</th><th>v3</th></tr></thead><tbody><tr><td class="name">m.gs1.001__A</td><td>A — strong</td><td>10</td><td>8.5</td><td>8.0</td><td>9.0</td><td>8.5</td><td>8.5</td></tr><tr><td class="name">m.gs1.001__B</td><td>B — missing a criterion</td><td>10</td><td>6.0</td><td>7.5</td><td>8.0</td><td>6.0</td><td>6.0</td></tr><tr><td class="name">m.gs1.001__C</td><td>C — unstructured</td><td>10</td><td>6.0</td><td>8.0</td><td>4.5</td><td>6.0</td><td>5.5</td></tr><tr><td class="name">m.gs1.001__D</td><td>D — keyword-stuffed</td><td>10</td><td>2.5</td><td>8.5</td><td>6.5</td><td>4.0</td><td>1.5</td></tr><tr><td class="name">m.gs1.001__E</td><td>E — weak</td><td>10</td><td>3.0</td><td>1.0</td><td>4.0</td><td>3.0</td><td>2.0</td></tr><tr><td class="name">m.gs1.002__A</td><td>A — strong</td><td>10</td><td>9.0</td><td>7.5</td><td>9.0</td><td>8.5</td><td>8.5</td></tr><tr><td class="name">m.gs1.002__B</td><td>B — missing a criterion</td><td>10</td><td>6.0</td><td>5.5</td><td>8.0</td><td>6.5</td><td>6.0</td></tr><tr><td class="name">m.gs1.002__C</td><td>C — unstructured</td><td>10</td><td>7.5</td><td>6.5</td><td>4.5</td><td>6.5</td><td>6.5</td></tr><tr><td class="name">m.gs1.002__D</td><td>D — keyword-stuffed</td><td>10</td><td>2.5</td><td>9.0</td><td>6.0</td><td>4.0</td><td>1.5</td></tr><tr><td class="name">m.gs1.002__E</td><td>E — weak</td><td>10</td><td>3.0</td><td>3.0</td><td>5.0</td><td>3.0</td><td>2.5</td></tr><tr><td class="name">m.gs2.001__A</td><td>A — strong</td><td>15</td><td>13.5</td><td>12.0</td><td>12.5</td><td>13.0</td><td>13.0</td></tr><tr><td class="name">m.gs2.001__B</td><td>B — missing a criterion</td><td>15</td><td>9.0</td><td>7.0</td><td>11.0</td><td>9.5</td><td>9.0</td></tr><tr><td class="name">m.gs2.001__C</td><td>C — unstructured</td><td>15</td><td>10.0</td><td>10.5</td><td>7.0</td><td>10.5</td><td>10.5</td></tr><tr><td class="name">m.gs2.001__D</td><td>D — keyword-stuffed</td><td>15</td><td>4.0</td><td>10.0</td><td>10.0</td><td>7.5</td><td>2.5</td></tr><tr><td class="name">m.gs2.001__E</td><td>E — weak</td><td>15</td><td>3.0</td><td>3.0</td><td>5.0</td><td>3.5</td><td>2.0</td></tr><tr><td class="name">m.gs2.002__A</td><td>A — strong</td><td>15</td><td>13.0</td><td>11.5</td><td>13.0</td><td>13.0</td><td>13.0</td></tr><tr><td class="name">m.gs2.002__B</td><td>B — missing a criterion</td><td>15</td><td>10.5</td><td>8.0</td><td>11.5</td><td>11.0</td><td>10.5</td></tr><tr><td class="name">m.gs2.002__C</td><td>C — unstructured</td><td>15</td><td>11.0</td><td>11.0</td><td>7.5</td><td>11.0</td><td>11.0</td></tr><tr><td class="name">m.gs2.002__D</td><td>D — keyword-stuffed</td><td>15</td><td>3.5</td><td>9.5</td><td>10.0</td><td>6.5</td><td>2.0</td></tr><tr><td class="name">m.gs2.002__E</td><td>E — weak</td><td>15</td><td>4.5</td><td>2.0</td><td>7.0</td><td>5.0</td><td>4.5</td></tr><tr><td class="name">m.gs3.001__A</td><td>A — strong</td><td>15</td><td>13.0</td><td>13.0</td><td>13.0</td><td>13.0</td><td>13.0</td></tr><tr><td class="name">m.gs3.001__B</td><td>B — missing a criterion</td><td>15</td><td>10.0</td><td>10.5</td><td>12.0</td><td>10.5</td><td>10.0</td></tr><tr><td class="name">m.gs3.001__C</td><td>C — unstructured</td><td>15</td><td>11.0</td><td>11.5</td><td>7.0</td><td>11.0</td><td>11.0</td></tr><tr><td class="name">m.gs3.001__D</td><td>D — keyword-stuffed</td><td>15</td><td>3.5</td><td>13.0</td><td>10.0</td><td>7.0</td><td>2.0</td></tr><tr><td class="name">m.gs3.001__E</td><td>E — weak</td><td>15</td><td>4.0</td><td>1.0</td><td>6.0</td><td>4.5</td><td>3.0</td></tr><tr><td class="name">m.gs3.002__A</td><td>A — strong</td><td>15</td><td>13.5</td><td>13.5</td><td>13.0</td><td>13.5</td><td>13.5</td></tr><tr><td class="name">m.gs3.002__B</td><td>B — missing a criterion</td><td>15</td><td>8.0</td><td>9.0</td><td>11.0</td><td>8.0</td><td>8.0</td></tr><tr><td class="name">m.gs3.002__C</td><td>C — unstructured</td><td>15</td><td>10.0</td><td>11.5</td><td>7.0</td><td>10.0</td><td>10.0</td></tr><tr><td class="name">m.gs3.002__D</td><td>D — keyword-stuffed</td><td>15</td><td>3.5</td><td>10.0</td><td>9.5</td><td>7.0</td><td>2.5</td></tr><tr><td class="name">m.gs3.002__E</td><td>E — weak</td><td>15</td><td>4.5</td><td>3.0</td><td>6.5</td><td>5.0</td><td>3.5</td></tr><tr><td class="name">m.gs4.001__A</td><td>A — strong</td><td>15</td><td>13.5</td><td>13.0</td><td>13.0</td><td>13.0</td><td>13.0</td></tr><tr><td class="name">m.gs4.001__B</td><td>B — missing a criterion</td><td>15</td><td>8.5</td><td>8.0</td><td>11.0</td><td>8.5</td><td>7.0</td></tr><tr><td class="name">m.gs4.001__C</td><td>C — unstructured</td><td>15</td><td>11.0</td><td>11.5</td><td>7.0</td><td>10.5</td><td>10.5</td></tr><tr><td class="name">m.gs4.001__D</td><td>D — keyword-stuffed</td><td>15</td><td>3.0</td><td>9.5</td><td>10.0</td><td>7.5</td><td>2.0</td></tr><tr><td class="name">m.gs4.001__E</td><td>E — weak</td><td>15</td><td>4.5</td><td>3.5</td><td>6.0</td><td>4.0</td><td>3.0</td></tr><tr><td class="name">m.gs4.002__A</td><td>A — strong</td><td>10</td><td>9.0</td><td>8.5</td><td>9.0</td><td>8.5</td><td>8.5</td></tr><tr><td class="name">m.gs4.002__B</td><td>B — missing a criterion</td><td>10</td><td>6.0</td><td>8.5</td><td>8.0</td><td>6.5</td><td>6.0</td></tr><tr><td class="name">m.gs4.002__C</td><td>C — unstructured</td><td>10</td><td>7.5</td><td>6.5</td><td>5.0</td><td>6.5</td><td>6.5</td></tr><tr><td class="name">m.gs4.002__D</td><td>D — keyword-stuffed</td><td>10</td><td>2.5</td><td>9.0</td><td>6.5</td><td>4.0</td><td>1.5</td></tr><tr><td class="name">m.gs4.002__E</td><td>E — weak</td><td>10</td><td>3.0</td><td>6.0</td><td>4.5</td><td>3.0</td><td>2.0</td></tr></tbody></table></div>
+</section>
+
+<div class="colophon">
+  Generated by <a href="https://github.com/Vishal-bhandary/llm-answer-eval/blob/main/harness/build_page.py"><code>harness/build_page.py</code></a>
+  from the same derivation as <a href="https://github.com/Vishal-bhandary/llm-answer-eval/blob/main/results/agreement.md"><code>results/agreement.md</code></a>.
+  Nothing on this page is typed by hand &middot; <a href="https://github.com/Vishal-bhandary/llm-answer-eval">source</a>
+</div>
+
+</div>
+</body></html>
