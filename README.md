@@ -181,8 +181,8 @@ significant tokens are ≥70% contained in the question before scoring concepts.
 
 | Repo | What it is |
 |---|---|
-| [ai-exam-mentor](https://github.com/Vishal-bhandary/ai-exam-mentor) | The product. Its Mains evaluation screen links here, and the 85% content ceiling on its offline engine is a direct consequence of Finding 1. |
-| [mentor-analytics](https://github.com/Vishal-bhandary/mentor-analytics) | Funnel, retention and experiment teardown of that product. |
+| [ai-exam-mentor](https://github.com/Vishal-bhandary/ai-exam-mentor) · [**live app →**](https://vishal-bhandary.github.io/ai-exam-mentor/) | The product. Its Mains evaluation screen links here, and the 85% content ceiling on its offline engine is a direct consequence of Finding 1. |
+| [mentor-analytics](https://github.com/Vishal-bhandary/mentor-analytics) · [**dashboard →**](https://vishal-bhandary.github.io/mentor-analytics/) | Funnel, retention and experiment teardown of that product. |
 
 ---
 
